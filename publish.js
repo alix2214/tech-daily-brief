@@ -12,7 +12,7 @@ function git(args) {
     cwd: ROOT,
     encoding: 'utf8',
     stdio: ['ignore', 'pipe', 'pipe'],
-    env: { ...process.env, GIT_TERMINAL_PROMPT: '0', GCM_INTERACTIVE: 'never' },
+    env: { ...process.env, GIT_TERMINAL_PROMPT: '0' },
   }).trim();
 }
 
