@@ -17,6 +17,9 @@
 
   const PAGE_SIZE = 24;
 
+  // 静态托管（GitHub Pages）或直接打开本地 HTML 时没有后端接口，改用 data.js 快照
+  const STATIC_MODE = location.protocol === 'file:' || /\.github\.io$/i.test(location.hostname);
+
   const state = {
     data: null,
     region: 'all',
@@ -46,6 +49,7 @@
     sideTopics: $('#sideTopics'),
     sideSources: $('#sideSources'),
     footMeta: $('#footMeta'),
+    freshNote: $('#freshNote'),
     toast: $('#toast'),
   };
 
@@ -317,13 +321,14 @@
   /* ───────────── 数据加载 / 刷新 ───────────── */
 
   async function loadFromServer() {
+    if (STATIC_MODE) return; // 静态站点直接使用 data.js 快照
     try {
       const res = await fetch('/api/news', { cache: 'no-store' });
       if (!res.ok) return;
       const data = await res.json();
       render(data);
     } catch (_) {
-      // file:// 或离线时，使用内嵌在 data.js 里的数据
+      // 离线时保留 data.js 快照
     }
   }
 
@@ -333,6 +338,12 @@
     el.refreshBtn.classList.add('loading');
     el.refreshBtn.disabled = true;
     try {
+      if (STATIC_MODE) {
+        // 静态站点没有刷新接口，重新载入页面获取最新发布的快照
+        toast('正在载入最新快照…');
+        setTimeout(() => location.reload(), 350);
+        return;
+      }
       const res = await fetch('/api/refresh', { method: 'POST' });
       if (!res.ok) {
         let msg = '服务端返回 ' + res.status;
@@ -430,6 +441,12 @@
     bindEvents();
     if (window.__NEWS__) render(window.__NEWS__);
     loadFromServer();
+    if (STATIC_MODE) {
+      if (el.freshNote) {
+        el.freshNote.textContent = '数据每日自动抓取并发布到本页；点击右上角「刷新」可重新载入最新快照。';
+      }
+      return;
+    }
     // 每 10 分钟静默同步一次服务端数据
     setInterval(() => {
       if (!document.hidden) loadFromServer();

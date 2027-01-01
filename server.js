@@ -110,6 +110,16 @@ const server = http.createServer(async (req, res) => {
     return sendJson(res, 200, { ok: true, port: PORT });
   }
 
+  // 公共数据文件（与 GitHub Pages 上的 /data/news.json 路径保持一致）
+  if (pathname === '/data/news.json') {
+    const data = readNews();
+    if (!data) {
+      res.writeHead(404, { 'Content-Type': 'application/json; charset=utf-8' });
+      return res.end(JSON.stringify({ error: '暂无数据，请先执行 npm run fetch' }));
+    }
+    return sendJson(res, 200, data);
+  }
+
   if (req.method !== 'GET' && req.method !== 'HEAD') {
     res.writeHead(405);
     return res.end();

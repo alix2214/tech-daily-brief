@@ -2,12 +2,12 @@
 node_modules/
 *.log
 
-# 运行时生成的数据（执行 npm run fetch 后重新生成）
-data/
-public/data.js
-
 # 本地/系统文件
 .workbuddy/
 .preview/
+_site/
 .DS_Store
 Thumbs.db
+
+# 说明：data/news.json 与 public/data.js 每日随抓取更新并提交到仓库，
+# 用于 GitHub Pages 公共站点与公共数据接口，因此不再忽略。

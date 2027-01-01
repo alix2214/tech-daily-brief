@@ -5,7 +5,8 @@
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
-    "fetch": "node fetcher.js"
+    "fetch": "node fetcher.js",
+    "publish:data": "node publish.js"
   },
   "keywords": ["科技新闻", "简报", "RSS", "聚合"],
   "license": "MIT",
