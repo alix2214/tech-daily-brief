@@ -1,0 +1,13 @@
+# 依赖与日志
+node_modules/
+*.log
+
+# 运行时生成的数据（执行 npm run fetch 后重新生成）
+data/
+public/data.js
+
+# 本地/系统文件
+.workbuddy/
+.preview/
+.DS_Store
+Thumbs.db

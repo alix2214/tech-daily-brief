@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>科技简报 · 每日国内外科技要闻</title>
+  <meta name="description" content="每天汇总国内外主流科技媒体的最新报道，涵盖 AI、芯片、消费电子、汽车出行、航天与科学前沿。">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c8402a'/%3E%3Ctext x='32' y='45' font-size='38' text-anchor='middle' fill='white' font-family='Georgia,serif' font-weight='700'%3ET%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="/" aria-label="科技简报首页">
+        <span class="brand-mark">T</span>
+        <span class="brand-text"><b>科技简报</b><small>TECH DAILY BRIEF</small></span>
+      </a>
+      <div class="top-actions">
+        <span class="today-pill" id="todayPill">—</span>
+        <button class="btn" id="themeBtn" type="button" title="切换深浅色">夜间</button>
+        <button class="btn btn-accent" id="refreshBtn" type="button" title="立即抓取最新新闻">
+          <span class="spinner" aria-hidden="true"></span><span>刷新</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap">
+
+    <section class="masthead">
+      <div class="kicker">
+        <span id="dateText">—</span>
+        <span class="sep">·</span>
+        <span id="issueText">—</span>
+        <span class="sep">·</span>
+        <span id="updatedText">—</span>
+      </div>
+      <h1>今日科技简报</h1>
+      <p class="lede">汇总国内外主流科技媒体的最新报道，按 AI、芯片、消费电子、汽车出行、航天探索等主题归类，一页读完今日科技。</p>
+      <div class="stats" id="stats"></div>
+    </section>
+
+    <div class="layout">
+      <main>
+        <section class="highlights" aria-labelledby="hlTitle">
+          <div class="sec-head">
+            <h2 id="hlTitle">今日要闻</h2>
+            <span class="sec-note">编辑精选 · 5 条</span>
+          </div>
+          <ol class="hl-list" id="hlList"></ol>
+        </section>
+
+        <div class="filters">
+          <div class="toolbar">
+            <label class="search">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+              <input id="searchInput" type="search" placeholder="搜索标题、摘要或来源…" autocomplete="off" spellcheck="false">
+            </label>
+            <div class="seg" id="regionSeg" role="tablist" aria-label="地区筛选">
+              <button type="button" class="on" data-region="all">全部</button>
+              <button type="button" data-region="cn">国内</button>
+              <button type="button" data-region="intl">国外</button>
+            </div>
+          </div>
+          <div class="chips" id="topicChips" role="tablist" aria-label="主题筛选"></div>
+        </div>
+
+        <div class="result-note" id="resultNote"></div>
+        <div class="feed" id="feed"></div>
+        <div class="more-wrap">
+          <button class="btn more-btn" id="moreBtn" type="button">加载更多</button>
+        </div>
+      </main>
+
+      <aside class="sidebar">
+        <section class="side-card">
+          <h3>主题分布</h3>
+          <div class="bars" id="sideTopics"></div>
+        </section>
+        <section class="side-card">
+          <h3>新闻来源</h3>
+          <div class="src-list" id="sideSources"></div>
+        </section>
+        <section class="side-note">
+          <p><strong>关于本简报</strong></p>
+          <p>数据来自各媒体公开 RSS，内容版权归原作者所有，本站仅作标题与摘要聚合。点击任意标题可跳转原文。</p>
+          <p>数据每 30 分钟自动更新一次，也可点击右上角「刷新」立即获取。</p>
+        </section>
+      </aside>
+    </div>
+
+    <footer class="footer">
+      <span>科技简报 TECH DAILY BRIEF</span>
+      <span id="footMeta">—</span>
+    </footer>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

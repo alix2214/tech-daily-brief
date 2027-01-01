@@ -1,0 +1,15 @@
+{
+  "name": "tech-daily-brief",
+  "version": "1.0.0",
+  "description": "科技简报 · 每日国内外科技新闻聚合应用",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "fetch": "node fetcher.js"
+  },
+  "keywords": ["科技新闻", "简报", "RSS", "聚合"],
+  "license": "MIT",
+  "dependencies": {
+    "rss-parser": "^3.13.0"
+  }
+}

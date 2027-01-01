@@ -1,0 +1,444 @@
+/* 科技简报 · 前端逻辑 */
+(function () {
+  'use strict';
+
+  const TOPIC_COLORS = {
+    'AI': '#d4552f',
+    '芯片': '#3b6ea5',
+    '消费电子': '#b7791f',
+    '汽车出行': '#2f8a68',
+    '航天探索': '#6b5bb5',
+    '科学前沿': '#248f8f',
+    '互联网商业': '#b0537a',
+    '软件开源': '#5f7d3c',
+    '网络安全': '#9a4a38',
+    '综合': '#928b7d',
+  };
+
+  const PAGE_SIZE = 24;
+
+  const state = {
+    data: null,
+    region: 'all',
+    topic: 'all',
+    query: '',
+    limit: PAGE_SIZE,
+    refreshing: false,
+  };
+
+  const $ = (sel, root) => (root || document).querySelector(sel);
+
+  const el = {
+    todayPill: $('#todayPill'),
+    themeBtn: $('#themeBtn'),
+    refreshBtn: $('#refreshBtn'),
+    dateText: $('#dateText'),
+    issueText: $('#issueText'),
+    updatedText: $('#updatedText'),
+    stats: $('#stats'),
+    hlList: $('#hlList'),
+    searchInput: $('#searchInput'),
+    regionSeg: $('#regionSeg'),
+    topicChips: $('#topicChips'),
+    resultNote: $('#resultNote'),
+    feed: $('#feed'),
+    moreBtn: $('#moreBtn'),
+    sideTopics: $('#sideTopics'),
+    sideSources: $('#sideSources'),
+    footMeta: $('#footMeta'),
+    toast: $('#toast'),
+  };
+
+  /* ───────────── 工具函数 ───────────── */
+
+  const pad = (n) => (n < 10 ? '0' + n : '' + n);
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({
+      '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
+    }[c]));
+  }
+
+  function color(topic) {
+    return TOPIC_COLORS[topic] || '#928b7d';
+  }
+
+  // 按北京时间拆解日期
+  function bjParts(input) {
+    let t = input instanceof Date ? input.getTime() : new Date(input).getTime();
+    if (isNaN(t)) t = Date.now();
+    const d = new Date(t + 8 * 3600 * 1000);
+    return {
+      y: d.getUTCFullYear(),
+      m: d.getUTCMonth() + 1,
+      d: d.getUTCDate(),
+      hh: d.getUTCHours(),
+      mm: d.getUTCMinutes(),
+      wd: d.getUTCDay(),
+    };
+  }
+
+  function dayOfYear(y, m, d) {
+    return Math.floor((Date.UTC(y, m - 1, d) - Date.UTC(y, 0, 0)) / 86400000);
+  }
+
+  function relTime(iso) {
+    if (!iso) return '时间未知';
+    const t = new Date(iso).getTime();
+    if (isNaN(t)) return '时间未知';
+    const diff = Date.now() - t;
+    if (diff < 60 * 1000) return '刚刚';
+    if (diff < 3600 * 1000) return Math.floor(diff / 60000) + ' 分钟前';
+    if (diff < 24 * 3600 * 1000) return Math.floor(diff / 3600000) + ' 小时前';
+    const p = bjParts(t);
+    if (diff < 48 * 3600 * 1000) return `昨天 ${pad(p.hh)}:${pad(p.mm)}`;
+    return `${p.m}月${p.d}日 ${pad(p.hh)}:${pad(p.mm)}`;
+  }
+
+  /* ───────────── 主题 ───────────── */
+
+  function applyTheme(theme) {
+    document.documentElement.setAttribute('data-theme', theme);
+    if (el.themeBtn) el.themeBtn.textContent = theme === 'dark' ? '日间' : '夜间';
+  }
+
+  function initTheme() {
+    const qs = new URLSearchParams(location.search).get('theme');
+    if (qs === 'dark' || qs === 'light') {
+      applyTheme(qs);
+      return;
+    }
+    let saved = null;
+    try { saved = localStorage.getItem('td-theme'); } catch (_) {}
+    const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    applyTheme(saved || (prefersDark ? 'dark' : 'light'));
+  }
+
+  /* ───────────── 渲染：头部 ───────────── */
+
+  function renderHeader() {
+    const d = state.data;
+    const p = bjParts(d.generatedAt);
+    const wd = ['星期日', '星期一', '星期二', '星期三', '星期四', '星期五', '星期六'][p.wd];
+    const doy = dayOfYear(p.y, p.m, p.d);
+
+    el.dateText.textContent = `${p.y}年${p.m}月${p.d}日 · ${wd}`;
+    el.issueText.textContent = `第 ${doy} 期`;
+    el.updatedText.textContent = `更新于 ${pad(p.hh)}:${pad(p.mm)}`;
+    el.todayPill.textContent = `${p.m}月${p.d}日 · 第${doy}期`;
+    el.footMeta.textContent = `数据更新于 ${p.y}-${pad(p.m)}-${pad(p.d)} ${pad(p.hh)}:${pad(p.mm)}（北京时间） · 共 ${d.stats.total} 条`;
+    document.title = `${p.m}月${p.d}日科技简报 · 今日国内外科技要闻`;
+  }
+
+  function renderStats() {
+    const s = state.data.stats;
+    const cells = [
+      { v: s.total, l: '今日收录' },
+      { v: s.cn, l: '国内报道' },
+      { v: s.intl, l: '国外报道' },
+      { v: `${s.sourceOk}/${s.sourceCount}`, l: '可用来源' },
+    ];
+    el.stats.innerHTML = cells
+      .map((x) => `<div class="stat"><b>${esc(String(x.v))}</b><span>${x.l}</span></div>`)
+      .join('');
+  }
+
+  /* ───────────── 渲染：今日要闻 ───────────── */
+
+  function renderHighlights() {
+    const d = state.data;
+    const map = new Map(d.items.map((it) => [it.id, it]));
+    let list = (d.highlights || []).map((id) => map.get(id)).filter(Boolean);
+    if (!list.length) list = d.items.slice(0, 5);
+
+    el.hlList.innerHTML = list.map((it, i) => {
+      const reg = it.region === 'cn' ? '国内' : '国外';
+      const regCls = it.region === 'cn' ? 'reg' : 'reg intl';
+      const num = pad(i + 1);
+      const sum = it.summary ? `<p class="hl-sum">${esc(it.summary)}</p>` : '';
+      return `<li class="hl">
+        <span class="hl-no">${num}</span>
+        <div class="hl-body">
+          <div class="meta">
+            <span class="src">${esc(it.source)}</span>
+            <span class="${regCls}">${reg}</span>
+            <span>·</span>
+            <time>${esc(relTime(it.publishedAt))}</time>
+          </div>
+          <a class="hl-title" href="${esc(it.link)}" target="_blank" rel="noopener noreferrer">${esc(it.title)}</a>
+          ${sum}
+        </div>
+      </li>`;
+    }).join('');
+  }
+
+  /* ───────────── 渲染：主题筛选 ───────────── */
+
+  function topicEntries() {
+    const counts = state.data.stats.topicCounts || {};
+    return Object.entries(counts)
+      .filter(([, c]) => c > 0)
+      .sort((a, b) => {
+        const za = a[0] === '综合' ? 1 : 0;
+        const zb = b[0] === '综合' ? 1 : 0;
+        return za - zb || b[1] - a[1];
+      });
+  }
+
+  function renderChips() {
+    const entries = topicEntries();
+    if (state.topic !== 'all' && !entries.some(([t]) => t === state.topic)) {
+      state.topic = 'all';
+    }
+    const total = state.data.stats.total;
+    const html = [
+      `<button type="button" class="chip${state.topic === 'all' ? ' on' : ''}" data-topic="all">全部主题 <i>${total}</i></button>`,
+    ];
+    for (const [t, c] of entries) {
+      html.push(
+        `<button type="button" class="chip${state.topic === t ? ' on' : ''}" data-topic="${esc(t)}">` +
+        `<span class="dot" style="--dot:${color(t)}"></span>${esc(t)} <i>${c}</i></button>`
+      );
+    }
+    el.topicChips.innerHTML = html.join('');
+  }
+
+  function syncChips() {
+    Array.from(el.topicChips.children).forEach((b) => {
+      b.classList.toggle('on', b.dataset.topic === state.topic);
+    });
+  }
+
+  /* ───────────── 渲染：侧栏 ───────────── */
+
+  function renderSidebar() {
+    const entries = topicEntries();
+    const max = Math.max(1, ...entries.map((e) => e[1]));
+    el.sideTopics.innerHTML = entries.map(([t, c]) => `
+      <div class="bar-row">
+        <span class="bar-label">${esc(t)}</span>
+        <span class="bar-track"><span class="bar-fill" style="width:${Math.max(4, Math.round(c / max * 100))}%;--dot:${color(t)}"></span></span>
+        <b>${c}</b>
+      </div>`).join('');
+
+    el.sideSources.innerHTML = (state.data.sources || []).map((s) => {
+      const good = s.ok && s.count > 0;
+      const tip = s.error ? ` title="${esc(s.error)}"` : '';
+      return `<div class="src-row"${tip}>
+        <span class="status ${good ? '' : 'bad'}"></span>
+        <a class="src-name" href="${esc(s.site)}" target="_blank" rel="noopener noreferrer">${esc(s.name)}</a>
+        <em>${s.region === 'cn' ? '国内' : '国外'}</em>
+        <b>${good ? s.count : (s.ok ? '0' : '—')}</b>
+      </div>`;
+    }).join('');
+  }
+
+  /* ───────────── 渲染：新闻列表 ───────────── */
+
+  function filteredItems() {
+    const q = state.query.trim().toLowerCase();
+    return state.data.items.filter((it) => {
+      if (state.region !== 'all' && it.region !== state.region) return false;
+      if (state.topic !== 'all' && !(it.topics || []).includes(state.topic)) return false;
+      if (q) {
+        const hay = `${it.title} ${it.summary || ''} ${it.source}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+  }
+
+  function cardHtml(it) {
+    const reg = it.region === 'cn' ? '国内' : '国外';
+    const regCls = it.region === 'cn' ? 'reg' : 'reg intl';
+    const sum = it.summary ? `<p class="sum">${esc(it.summary)}</p>` : '';
+    const tags = (it.topics || []).map((t) =>
+      `<span class="tag" style="--dot:${color(t)}">${esc(t)}</span>`).join('');
+    const thumb = it.image
+      ? `<a class="thumb" href="${esc(it.link)}" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">` +
+        `<img src="${esc(it.image)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></a>`
+      : '';
+    return `<article class="card">
+      <div class="card-main">
+        <div class="meta">
+          <span class="src">${esc(it.source)}</span>
+          <span class="${regCls}">${reg}</span>
+          <span>·</span>
+          <time datetime="${esc(it.publishedAt || '')}">${esc(relTime(it.publishedAt))}</time>
+        </div>
+        <a class="title" href="${esc(it.link)}" target="_blank" rel="noopener noreferrer">${esc(it.title)}</a>
+        ${sum}
+        <div class="tags">${tags}</div>
+      </div>
+      ${thumb}
+    </article>`;
+  }
+
+  function renderFeed() {
+    if (!state.data) return;
+    const list = filteredItems();
+    const shown = list.slice(0, state.limit);
+
+    if (!shown.length) {
+      el.feed.innerHTML = `<div class="empty"><b>没有找到相关资讯</b>换个关键词，或清除部分筛选条件再试试</div>`;
+    } else {
+      el.feed.innerHTML = shown.map(cardHtml).join('');
+    }
+
+    const isFiltered = state.region !== 'all' || state.topic !== 'all' || state.query.trim() !== '';
+    el.resultNote.textContent = isFiltered
+      ? `筛选出 ${list.length} 条 · 共 ${state.data.stats.total} 条`
+      : `共 ${state.data.stats.total} 条 · 按发布时间排序`;
+
+    const remain = list.length - shown.length;
+    if (remain > 0) {
+      el.moreBtn.classList.remove('hidden');
+      el.moreBtn.textContent = `加载更多 · 还有 ${remain} 条`;
+    } else {
+      el.moreBtn.classList.add('hidden');
+    }
+  }
+
+  /* ───────────── 主渲染 ───────────── */
+
+  function render(data) {
+    if (!data || !Array.isArray(data.items) || !data.stats) return;
+    if (state.data && state.data.generatedAt === data.generatedAt) return;
+
+    state.data = data;
+    renderHeader();
+    renderStats();
+    renderHighlights();
+    renderChips();
+    renderSidebar();
+    renderFeed();
+  }
+
+  /* ───────────── 数据加载 / 刷新 ───────────── */
+
+  async function loadFromServer() {
+    try {
+      const res = await fetch('/api/news', { cache: 'no-store' });
+      if (!res.ok) return;
+      const data = await res.json();
+      render(data);
+    } catch (_) {
+      // file:// 或离线时，使用内嵌在 data.js 里的数据
+    }
+  }
+
+  async function refreshNow() {
+    if (state.refreshing) return;
+    state.refreshing = true;
+    el.refreshBtn.classList.add('loading');
+    el.refreshBtn.disabled = true;
+    try {
+      const res = await fetch('/api/refresh', { method: 'POST' });
+      if (!res.ok) {
+        let msg = '服务端返回 ' + res.status;
+        try { const j = await res.json(); if (j && j.error) msg = j.error; } catch (_) {}
+        throw new Error(msg);
+      }
+      const data = await res.json();
+      state.data = null;
+      render(data);
+      toast(`已更新 · ${data.date} · 共 ${data.stats.total} 条`);
+    } catch (e) {
+      toast('刷新失败：' + (e && e.message ? e.message : '请确认本地服务正在运行'));
+    } finally {
+      state.refreshing = false;
+      el.refreshBtn.classList.remove('loading');
+      el.refreshBtn.disabled = false;
+    }
+  }
+
+  /* ───────────── 提示 ───────────── */
+
+  let toastTimer = null;
+  function toast(msg) {
+    el.toast.textContent = msg;
+    el.toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => el.toast.classList.remove('show'), 2800);
+  }
+
+  /* ───────────── 事件绑定 ───────────── */
+
+  function bindEvents() {
+    el.refreshBtn.addEventListener('click', refreshNow);
+
+    el.themeBtn.addEventListener('click', () => {
+      const cur = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+      const next = cur === 'dark' ? 'light' : 'dark';
+      applyTheme(next);
+      try { localStorage.setItem('td-theme', next); } catch (_) {}
+    });
+
+    el.regionSeg.addEventListener('click', (e) => {
+      const btn = e.target.closest('button[data-region]');
+      if (!btn) return;
+      state.region = btn.dataset.region;
+      state.limit = PAGE_SIZE;
+      Array.from(el.regionSeg.children).forEach((b) => b.classList.toggle('on', b === btn));
+      renderFeed();
+    });
+
+    el.topicChips.addEventListener('click', (e) => {
+      const btn = e.target.closest('button[data-topic]');
+      if (!btn) return;
+      state.topic = btn.dataset.topic;
+      state.limit = PAGE_SIZE;
+      syncChips();
+      renderFeed();
+    });
+
+    let searchTimer = null;
+    el.searchInput.addEventListener('input', () => {
+      clearTimeout(searchTimer);
+      searchTimer = setTimeout(() => {
+        state.query = el.searchInput.value;
+        state.limit = PAGE_SIZE;
+        renderFeed();
+      }, 160);
+    });
+
+    el.moreBtn.addEventListener('click', () => {
+      state.limit += PAGE_SIZE;
+      renderFeed();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      const tag = (document.activeElement && document.activeElement.tagName) || '';
+      const typing = tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT';
+      if (e.key === '/' && !typing) {
+        e.preventDefault();
+        el.searchInput.focus();
+      } else if (e.key === 'Escape' && document.activeElement === el.searchInput) {
+        el.searchInput.value = '';
+        state.query = '';
+        state.limit = PAGE_SIZE;
+        renderFeed();
+        el.searchInput.blur();
+      }
+    });
+  }
+
+  /* ───────────── 启动 ───────────── */
+
+  function boot() {
+    initTheme();
+    bindEvents();
+    if (window.__NEWS__) render(window.__NEWS__);
+    loadFromServer();
+    // 每 10 分钟静默同步一次服务端数据
+    setInterval(() => {
+      if (!document.hidden) loadFromServer();
+    }, 10 * 60 * 1000);
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', boot);
+  } else {
+    boot();
+  }
+})();
