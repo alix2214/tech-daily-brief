@@ -1,19 +1,12 @@
-/* 科技简报 · 前端逻辑 */
+/* 科技简报 / 财经简报 · 前端逻辑（配置驱动，两个栏目共用） */
 (function () {
   'use strict';
 
-  const TOPIC_COLORS = {
-    'AI': '#d4552f',
-    '芯片': '#3b6ea5',
-    '消费电子': '#b7791f',
-    '汽车出行': '#2f8a68',
-    '航天探索': '#6b5bb5',
-    '科学前沿': '#248f8f',
-    '互联网商业': '#b0537a',
-    '软件开源': '#5f7d3c',
-    '网络安全': '#9a4a38',
-    '综合': '#928b7d',
-  };
+  // 页面注入的栏目配置：name / tagline / api / refreshApi / topicColors
+  const META = window.__BRIEF_META__ || {};
+  const TOPIC_COLORS = META.topicColors || {};
+  const API_NEWS = META.api || '/api/news';
+  const API_REFRESH = META.refreshApi || '/api/refresh';
 
   const PAGE_SIZE = 24;
 
@@ -39,6 +32,7 @@
     issueText: $('#issueText'),
     updatedText: $('#updatedText'),
     stats: $('#stats'),
+    markets: $('#markets'),
     hlList: $('#hlList'),
     searchInput: $('#searchInput'),
     regionSeg: $('#regionSeg'),
@@ -131,7 +125,7 @@
     el.updatedText.textContent = `更新于 ${pad(p.hh)}:${pad(p.mm)}`;
     el.todayPill.textContent = `${p.m}月${p.d}日 · 第${doy}期`;
     el.footMeta.textContent = `数据更新于 ${p.y}-${pad(p.m)}-${pad(p.d)} ${pad(p.hh)}:${pad(p.mm)}（北京时间） · 共 ${d.stats.total} 条`;
-    document.title = `${p.m}月${p.d}日科技简报 · 今日国内外科技要闻`;
+    document.title = `${p.m}月${p.d}日${META.name || '简报'} · ${META.tagline || '今日要闻'}`;
   }
 
   function renderStats() {
@@ -145,6 +139,46 @@
     el.stats.innerHTML = cells
       .map((x) => `<div class="stat"><b>${esc(String(x.v))}</b><span>${x.l}</span></div>`)
       .join('');
+  }
+
+  /* ───────────── 渲染：行情快照（仅财经栏目有 #markets 容器） ───────────── */
+
+  function fmtNum(n) {
+    const v = Number(n);
+    if (!Number.isFinite(v)) return '—';
+    return v.toLocaleString('zh-CN', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  }
+
+  function renderMarkets() {
+    if (!el.markets) return;
+    const m = state.data && state.data.markets;
+    const items = m && Array.isArray(m.items) ? m.items : [];
+    if (!items.length) {
+      el.markets.hidden = true;
+      el.markets.innerHTML = '';
+      return;
+    }
+    const p = bjParts(m.fetchedAt || state.data.generatedAt);
+    const asOf = `${p.m}月${p.d}日 ${pad(p.hh)}:${pad(p.mm)}`;
+    el.markets.innerHTML = `
+      <div class="market-head">
+        <b>行情快照</b>
+        <span>${esc(m.source || '')} · 抓取于 ${asOf}（北京时间）</span>
+      </div>
+      <div class="market-grid">${items.map((it) => {
+        const pct = Number(it.changePct);
+        const chg = Number(it.change);
+        const dir = pct > 0 ? 'up' : (pct < 0 ? 'down' : 'flat');
+        const pctTxt = Number.isFinite(pct) ? `${pct > 0 ? '+' : ''}${pct.toFixed(2)}%` : '—';
+        const chgTxt = Number.isFinite(chg) ? `${chg > 0 ? '+' : ''}${chg.toFixed(2)}` : '—';
+        return `<div class="market-card" title="${esc(it.name)}${it.time ? ' · ' + esc(it.time) : ''}">
+          <span class="m-name">${esc(it.name)}</span>
+          <b class="m-price">${esc(fmtNum(it.price))}</b>
+          <span class="m-chg ${dir}"><span>${chgTxt}</span><span>${pctTxt}</span></span>
+        </div>`;
+      }).join('')}</div>
+      <p class="market-note">${esc(m.note || '延迟行情，仅供参考，不构成投资建议')}</p>`;
+    el.markets.hidden = false;
   }
 
   /* ───────────── 渲染：今日要闻 ───────────── */
@@ -312,6 +346,7 @@
     state.data = data;
     renderHeader();
     renderStats();
+    renderMarkets();
     renderHighlights();
     renderChips();
     renderSidebar();
@@ -323,7 +358,7 @@
   async function loadFromServer() {
     if (STATIC_MODE) return; // 静态站点直接使用 data.js 快照
     try {
-      const res = await fetch('/api/news', { cache: 'no-store' });
+      const res = await fetch(API_NEWS, { cache: 'no-store' });
       if (!res.ok) return;
       const data = await res.json();
       render(data);
@@ -344,7 +379,7 @@
         setTimeout(() => location.reload(), 350);
         return;
       }
-      const res = await fetch('/api/refresh', { method: 'POST' });
+      const res = await fetch(API_REFRESH, { method: 'POST' });
       if (!res.ok) {
         let msg = '服务端返回 ' + res.status;
         try { const j = await res.json(); if (j && j.error) msg = j.error; } catch (_) {}

@@ -1,25 +1,21 @@
-// 科技简报 · 抓取与聚合引擎
-// 用法: node fetcher.js
-// 产出: data/news.json + public/data.js
+// 科技简报 / 财经简报 · 通用抓取与聚合引擎
+// 用法: node fetcher.js [tech|finance|all]   （默认 all；npm run fetch 等价）
+// 栏目配置: briefs/*.js（源、主题规则、评分、产出路径）
+// 产出: 各栏目 dataFile（JSON）+ snapshotFile（window.__NEWS__ 快照）
 
 const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 const Parser = require('rss-parser');
-const SOURCES = require('./sources');
+const { fetchMarkets } = require('./markets');
 
 const ROOT = __dirname;
-const DATA_DIR = path.join(ROOT, 'data');
-const PUBLIC_DIR = path.join(ROOT, 'public');
-const NEWS_FILE = path.join(DATA_DIR, 'news.json');
-const DATA_JS_FILE = path.join(PUBLIC_DIR, 'data.js');
+const BRIEFS = {
+  tech: require('./briefs/tech'),
+  finance: require('./briefs/finance'),
+};
 
-const WINDOW_HOURS = 72;      // 只保留最近 72 小时的新闻
-const MAX_PER_SOURCE = 30;    // 每个源最多取多少条
 const FETCH_TIMEOUT = 15000;
-
-// 无法从当前网络加载的图片域名，直接丢弃，避免前端留白
-const IMAGE_HOST_BLOCKLIST = ['cdn.arstechnica.net'];
 
 const parser = new Parser({
   customFields: {
@@ -88,60 +84,9 @@ function hashId(str) {
 
 /* ───────────────────────── 主题分类 ───────────────────────── */
 
-const TOPIC_RULES = [
-  ['AI', [
-    /\bAI\b/, /人工智能/, /大模型/, /大语言模型/, /生成式/, /机器学习/, /深度学习/,
-    /智能体/, /OpenAI/, /Anthropic/, /Claude/, /ChatGPT/, /GPT-?[0-9]/i, /Gemini/,
-    /DeepSeek/i, /通义/, /文心/, /豆包/, /Kimi/i, /\bLLM\b/, /算力/, /智算/, /AIGC/i,
-    /Neuralink/i, /Copilot/i, /模型/, /推理/, /训练/,
-  ]],
-  ['芯片', [
-    /芯片/, /半导体/, /晶圆/, /光刻/, /台积电/, /\bTSMC\b/i, /英伟达/, /\bNVIDIA\b/i,
-    /\bAMD\b/, /英特尔/, /\bIntel\b/i, /高通/, /联发科/, /\bARM\b/, /RISC-V/i, /HBM/i,
-    /制程/, /\bSoC\b/i, /闪存/, /\bDDR\b/i, /\bEUV\b/i, /GPU/i, /处理器/, /晶片/,
-  ]],
-  ['消费电子', [
-    /手机/, /iPhone/i, /iPad/i, /\bMac\b/, /MacBook/i, /华为/, /小米/, /\bOPPO\b/i, /\bvivo\b/i,
-    /荣耀/, /平板/, /耳机/, /智能手表/, /可穿戴/, /笔记本/, /电脑/, /相机/, /苹果/,
-    /\bApple\b/i, /三星/, /Samsung/i, /索尼/, /\bSony\b/i, /Pixel/i, /Galaxy/i, /鸿蒙/,
-    /HarmonyOS/i, /折叠屏/, /智能家居/, /AR\s*眼镜|VR\s*头显|\bXR\b/i, /音箱/, /电视/,
-  ]],
-  ['汽车出行', [
-    /汽车/, /电动车/, /\bEV\b/, /特斯拉/, /Tesla/i, /比亚迪/, /蔚来/, /小鹏/, /理想汽车/,
-    /自动驾驶/, /智驾/, /Robotaxi/i, /动力电池/, /充电桩/, /车企/, /车机/, /低空/,
-    /飞行汽车/, /eVTOL/i, /Waymo/i, /Uber/i, /滴滴/, /网约车/, /辅助驾驶/, /车载/,
-  ]],
-  ['航天探索', [
-    /航天/, /火箭/, /卫星/, /太空/, /\bNASA\b/, /SpaceX/i, /星舰/, /Starship/i, /月球/,
-    /火星/, /空间站/, /探月/, /商业航天/, /蓝箭/, /星际/, /载人飞船/, /轨道/, /探测器/,
-    /Rocket/i, /Spaceflight/i, /卫星互联网/,
-  ]],
-  ['科学前沿', [
-    /量子/, /基因/, /临床/, /脑机/, /癌症/, /疫苗/, /物理学/, /天文学家/, /诺贝尔/,
-    /科研/, /实验室/, /论文/, /期刊/, /Nature/i, /Science/i, /生物学/, /材料科学/,
-    /核聚变/, /核钟|光钟|胶球/, /暗物质/, /中微子/, /天文/, /古生物/, /医学/, /新药/,
-  ]],
-  ['互联网商业', [
-    /融资/, /上市/, /\bIPO\b/, /收购/, /并购/, /财报/, /营收/, /估值/, /电商/, /抖音/,
-    /TikTok/i, /微信/, /腾讯/, /阿里/, /字节/, /美团/, /京东/, /拼多多/, /小红书/,
-    /社交/, /\bMeta\b/, /\bGoogle\b/i, /谷歌/, /微软/, /Microsoft/i, /亚马逊/, /Amazon/i,
-    /百度/, /网易/, /订阅/, /广告/, /会员/, /创业/, /独角兽/, /裁员/, /市值/, /股价/,
-  ]],
-  ['软件开源', [
-    /开源/, /GitHub/i, /\bLinux\b/, /Windows/i, /Android/i, /安卓/, /\biOS\b/, /浏览器/,
-    /Chrome/i, /Firefox/i, /软件/, /系统更新/, /系统升级/, /\bAPI\b/, /\bSDK\b/, /开发者/,
-    /编程/, /代码/, /程序员/, /\bPython\b/, /\bRust\b/, /JavaScript/i, /应用商店/,
-    /开源模型|开源社区|开源项目/, /补丁/, /客户端/,
-  ]],
-  ['网络安全', [
-    /网络安全/, /漏洞/, /黑客/, /勒索/, /诈骗/, /隐私/, /木马/, /病毒/, /钓鱼/, /数据泄露/,
-    /零日/, /0day/i, /CVE-\d+/i, /后量子/, /加密/, /密码/, /安全厂商/, /攻击者/, /反诈/,
-  ]],
-];
-
-function classify(text) {
+function classify(text, profile) {
   const hits = [];
-  for (const [topic, patterns] of TOPIC_RULES) {
+  for (const [topic, patterns] of profile.topicRules) {
     if (hits.length >= 3) break;
     if (patterns.some((p) => p.test(text))) hits.push(topic);
   }
@@ -185,12 +130,13 @@ async function fetchText(url, timeoutMs = FETCH_TIMEOUT) {
   }
 }
 
-function extractImage(item) {
+function extractImage(item, profile) {
   const url = extractImageRaw(item);
   if (!url) return '';
   try {
     const host = new URL(url).hostname;
-    if (IMAGE_HOST_BLOCKLIST.some((h) => host === h || host.endsWith('.' + h))) return '';
+    const blocklist = profile.imageBlocklist || [];
+    if (blocklist.some((h) => host === h || host.endsWith('.' + h))) return '';
   } catch {
     return '';
   }
@@ -227,7 +173,7 @@ function pickDate(item) {
   return Number.isNaN(d.getTime()) ? null : d;
 }
 
-function normalizeItem(item, src) {
+function normalizeItem(item, src, profile) {
   const title = cleanText(item.title || '');
   if (!title) return null;
 
@@ -238,11 +184,11 @@ function normalizeItem(item, src) {
   let summary = cleanText(rawContent);
   // 有些源的摘要就是标题本身，去掉
   if (normalizeTitle(summary) === normalizeTitle(title)) summary = '';
-  summary = truncate(summary, 170);
+  summary = truncate(summary, profile.summaryMax || 170);
 
   const published = pickDate(item);
-  const topics = classify(title + ' ' + summary);
-  const image = extractImage(item);
+  const topics = classify(title + ' ' + summary, profile);
+  const image = extractImage(item, profile);
 
   return {
     id: hashId(link || title),
@@ -258,11 +204,11 @@ function normalizeItem(item, src) {
   };
 }
 
-async function fetchSource(src) {
+async function fetchSource(src, profile) {
   const xml = await fetchText(src.url);
   const feed = await parser.parseString(xml);
-  const raw = (feed.items || []).slice(0, MAX_PER_SOURCE);
-  return raw.map((it) => normalizeItem(it, src)).filter(Boolean);
+  const raw = (feed.items || []).slice(0, profile.maxPerSource || 30);
+  return raw.map((it) => normalizeItem(it, src, profile)).filter(Boolean);
 }
 
 /* ───────────────────────── 聚合 ───────────────────────── */
@@ -273,55 +219,72 @@ function beijingDate(d = new Date()) {
   }).format(d);
 }
 
-function highlightScore(it) {
+function highlightScore(it, profile) {
+  const sc = profile.scoring || {};
   const t = (it.title + ' ' + it.summary).toLowerCase();
-  const hot = /重磅|突发|首个|首款|突破|发布|推出|官宣|融资|收购|上市|开源|刷新|里程碑|launch|unveil|announce|breakthrough|first|raises|acquire|exclusive|reveal/i;
   let s = 0;
-  if (hot.test(t)) s += 3;
-  // 新闻价值：硬科技主题优先
+  if (sc.hot && sc.hot.test(t)) s += sc.hotBonus != null ? sc.hotBonus : 3;
+  // 新闻价值：主主题属于该栏目的重点主题时优先
   const main = it.topics[0];
-  if (main === 'AI' || main === '芯片' || main === '航天探索' || main === '科学前沿') s += 3;
-  else if (main && main !== '综合') s += 1.5;
-  if (it.summary) s += 1.5;
-  if (it.image) s += 0.5;
+  const primary = sc.primaryTopics || [];
+  if (primary.includes(main)) s += sc.primaryBonus != null ? sc.primaryBonus : 3;
+  else if (main && main !== '综合') s += sc.secondaryBonus != null ? sc.secondaryBonus : 1.5;
+  if (it.summary) s += sc.summaryBonus != null ? sc.summaryBonus : 1.5;
+  if (it.image) s += sc.imageBonus != null ? sc.imageBonus : 0.5;
   if (it.publishedAt) {
     const ageH = (Date.now() - new Date(it.publishedAt).getTime()) / 3600000;
-    s += Math.max(0, 2.5 - ageH / 10);
+    const base = sc.recencyBase != null ? sc.recencyBase : 2.5;
+    const decay = sc.recencyDecayHours != null ? sc.recencyDecayHours : 10;
+    s += Math.max(0, base - ageH / decay);
   }
   return s;
 }
 
-function pickHighlights(items, n = 5) {
+function pickHighlights(items, profile) {
+  const n = profile.highlightCount || 5;
+  const exclude = profile.scoring && profile.scoring.excludeFromHighlights;
   const scored = items
-    .map((it) => ({ it, s: highlightScore(it) }))
+    .map((it) => ({ it, s: highlightScore(it, profile) }))
     .sort((a, b) => b.s - a.s)
     .map((x) => x.it);
+  const eligible = exclude ? scored.filter((it) => !exclude.test(it.title)) : scored;
+
   const picked = [];
   const usedSources = new Set();
-  for (const it of scored) {
-    if (picked.length >= n) break;
-    if (usedSources.has(it.sourceId)) continue;
-    picked.push(it);
-    usedSources.add(it.sourceId);
-  }
-  for (const it of scored) {
-    if (picked.length >= n) break;
-    if (!picked.includes(it)) picked.push(it);
-  }
-  return picked.map((it) => it.id);
+  const pickRound = (pool) => {
+    for (const it of pool) {
+      if (picked.length >= n) break;
+      if (picked.includes(it)) continue;
+      if (usedSources.has(it.sourceId)) continue;
+      picked.push(it);
+      usedSources.add(it.sourceId);
+    }
+  };
+  const fill = (pool) => {
+    for (const it of pool) {
+      if (picked.length >= n) break;
+      if (!picked.includes(it)) picked.push(it);
+    }
+  };
+
+  pickRound(eligible);              // 第一轮：每个来源最多 1 条
+  fill(eligible);                   // 第二轮：来源不够时从高分补齐
+  if (picked.length < n) fill(scored); // 兜底：可选池不足时不再排除
+  return picked.slice(0, n).map((it) => it.id);
 }
 
-async function fetchAll() {
+async function fetchBrief(profile) {
   const fetchedAt = new Date();
-  const cutoff = fetchedAt.getTime() - WINDOW_HOURS * 3600 * 1000;
+  const windowHours = profile.windowHours || 72;
+  const cutoff = fetchedAt.getTime() - windowHours * 3600 * 1000;
 
-  const results = await Promise.allSettled(SOURCES.map((src) => fetchSource(src)));
+  const results = await Promise.allSettled(profile.sources.map((src) => fetchSource(src, profile)));
 
   const sourceStatus = [];
   const all = [];
 
   results.forEach((r, i) => {
-    const src = SOURCES[i];
+    const src = profile.sources[i];
     if (r.status === 'fulfilled') {
       // 过滤过期新闻（无日期的保留）
       const recent = r.value.filter((it) => {
@@ -333,7 +296,7 @@ async function fetchAll() {
     } else {
       const msg = (r.reason && r.reason.message) || '抓取失败';
       sourceStatus.push({ id: src.id, name: src.name, region: src.region, site: src.site, ok: false, count: 0, fetched: 0, error: msg });
-      console.warn(`[warn] ${src.name}: ${msg}`);
+      console.warn(`[warn] ${profile.id}/${src.name}: ${msg}`);
     }
   });
 
@@ -364,7 +327,7 @@ async function fetchAll() {
     total: unique.length,
     cn: unique.filter((x) => x.region === 'cn').length,
     intl: unique.filter((x) => x.region === 'intl').length,
-    sourceCount: SOURCES.length,
+    sourceCount: profile.sources.length,
     sourceOk: sourceStatus.filter((s) => s.ok && s.count > 0).length,
     topicCounts,
   };
@@ -372,32 +335,75 @@ async function fetchAll() {
   const payload = {
     generatedAt: fetchedAt.toISOString(),
     date: beijingDate(fetchedAt),
-    windowHours: WINDOW_HOURS,
+    windowHours,
     stats,
     sources: sourceStatus,
-    highlights: pickHighlights(unique, 5),
+    highlights: pickHighlights(unique, profile),
     items: unique,
   };
 
-  fs.mkdirSync(DATA_DIR, { recursive: true });
-  fs.writeFileSync(NEWS_FILE, JSON.stringify(payload, null, 2), 'utf8');
+  // 可选：行情快照（失败只告警，不影响新闻数据）
+  if (profile.markets) {
+    try {
+      const m = await fetchMarkets(profile.markets);
+      if (m) payload.markets = m;
+    } catch (e) {
+      console.warn(`[warn] ${profile.id}/行情快照失败: ${(e && e.message) || e}`);
+    }
+  }
 
-  fs.mkdirSync(PUBLIC_DIR, { recursive: true });
-  fs.writeFileSync(DATA_JS_FILE, 'window.__NEWS__ = ' + JSON.stringify(payload) + ';\n', 'utf8');
+  const dataFile = path.join(ROOT, profile.dataFile);
+  const snapshotFile = path.join(ROOT, profile.snapshotFile);
+  fs.mkdirSync(path.dirname(dataFile), { recursive: true });
+  fs.mkdirSync(path.dirname(snapshotFile), { recursive: true });
+  fs.writeFileSync(dataFile, JSON.stringify(payload, null, 2), 'utf8');
+  fs.writeFileSync(snapshotFile, `${profile.snapshotVar || 'window.__NEWS__'} = ${JSON.stringify(payload)};\n`, 'utf8');
 
   return payload;
 }
 
-module.exports = { fetchAll };
+// 抓取全部栏目（并行），返回 { tech: payload, finance: payload }
+async function fetchAllBriefs() {
+  const ids = Object.keys(BRIEFS);
+  const payloads = await Promise.all(ids.map((id) => fetchBrief(BRIEFS[id])));
+  const out = {};
+  ids.forEach((id, i) => { out[id] = payloads[i]; });
+  return out;
+}
+
+// 兼容旧调用：只抓科技栏目
+function fetchAll() {
+  return fetchBrief(BRIEFS.tech);
+}
+
+module.exports = { fetchBrief, fetchAllBriefs, fetchAll, BRIEFS };
+
+/* ───────────────────────── CLI ───────────────────────── */
+
+function printBrief(id, p) {
+  console.log(`[${id}] ${p.date} 共收录 ${p.stats.total} 条（国内 ${p.stats.cn} / 国外 ${p.stats.intl}），来源 ${p.stats.sourceOk}/${p.stats.sourceCount} 可用`);
+  for (const s of p.sources) {
+    console.log(`  ${s.ok && s.count > 0 ? '✓' : '✗'} ${s.name.padEnd(12)} ${s.ok ? s.count + ' 条' : (s.error || '失败')}`);
+  }
+  if (p.markets) {
+    console.log(`  行情快照 ${p.markets.items.length} 项（${p.markets.source}）：` + p.markets.items.map((x) => `${x.name} ${x.price} (${x.changePct > 0 ? '+' : ''}${x.changePct}%)`).join('  '));
+  }
+  const tc = Object.entries(p.stats.topicCounts).map(([k, v]) => `${k} ${v}`).join(' / ');
+  console.log(`  主题分布：${tc}`);
+}
 
 if (require.main === module) {
+  const arg = (process.argv[2] || 'all').toLowerCase();
+  const ids = arg === 'all' ? Object.keys(BRIEFS) : [arg];
+  if (!ids.every((id) => BRIEFS[id])) {
+    console.error(`未知栏目: ${arg}（可选: ${Object.keys(BRIEFS).join(' / ')} / all）`);
+    process.exit(1);
+  }
   const t0 = Date.now();
-  fetchAll()
-    .then((p) => {
-      console.log(`[ok] ${p.date} 共收录 ${p.stats.total} 条（国内 ${p.stats.cn} / 国外 ${p.stats.intl}），来源 ${p.stats.sourceOk}/${p.stats.sourceCount} 可用，用时 ${Date.now() - t0}ms`);
-      for (const s of p.sources) {
-        console.log(`  ${s.ok && s.count > 0 ? '✓' : '✗'} ${s.name.padEnd(12)} ${s.ok ? s.count + ' 条' : (s.error || '失败')}`);
-      }
+  Promise.all(ids.map((id) => fetchBrief(BRIEFS[id]).then((p) => [id, p])))
+    .then((pairs) => {
+      for (const [id, p] of pairs) printBrief(id, p);
+      console.log(`[ok] 用时 ${Date.now() - t0}ms`);
     })
     .catch((err) => {
       console.error('[fatal]', err);

@@ -1,0 +1,2473 @@
+{
+  "generatedAt": "2027-01-02T05:30:22.038Z",
+  "date": "2027-01-02",
+  "windowHours": 72,
+  "stats": {
+    "total": 158,
+    "cn": 91,
+    "intl": 67,
+    "sourceCount": 9,
+    "sourceOk": 9,
+    "topicCounts": {
+      "金融行业": 21,
+      "创投融资": 7,
+      "市场行情": 47,
+      "加密货币": 4,
+      "公司财报": 26,
+      "消费商业": 13,
+      "房地产": 4,
+      "综合": 71,
+      "宏观政策": 18,
+      "国际贸易": 13
+    }
+  },
+  "sources": [
+    {
+      "id": "wallstreetcn",
+      "name": "华尔街见闻",
+      "region": "cn",
+      "site": "https://wallstreetcn.com",
+      "ok": true,
+      "count": 40,
+      "fetched": 40
+    },
+    {
+      "id": "eastmoney",
+      "name": "东方财富",
+      "region": "cn",
+      "site": "https://finance.eastmoney.com",
+      "ok": true,
+      "count": 40,
+      "fetched": 40
+    },
+    {
+      "id": "ftchinese",
+      "name": "FT中文网",
+      "region": "cn",
+      "site": "https://www.ftchinese.com",
+      "ok": true,
+      "count": 11,
+      "fetched": 20
+    },
+    {
+      "id": "cnbc",
+      "name": "CNBC",
+      "region": "intl",
+      "site": "https://www.cnbc.com/business",
+      "ok": true,
+      "count": 2,
+      "fetched": 30
+    },
+    {
+      "id": "marketwatch",
+      "name": "MarketWatch",
+      "region": "intl",
+      "site": "https://www.marketwatch.com",
+      "ok": true,
+      "count": 10,
+      "fetched": 10
+    },
+    {
+      "id": "bloomberg",
+      "name": "Bloomberg",
+      "region": "intl",
+      "site": "https://www.bloomberg.com/markets",
+      "ok": true,
+      "count": 12,
+      "fetched": 12
+    },
+    {
+      "id": "ftcompanies",
+      "name": "FT Companies",
+      "region": "intl",
+      "site": "https://www.ft.com/companies",
+      "ok": true,
+      "count": 25,
+      "fetched": 25
+    },
+    {
+      "id": "bbc",
+      "name": "BBC Business",
+      "region": "intl",
+      "site": "https://www.bbc.com/business",
+      "ok": true,
+      "count": 15,
+      "fetched": 40
+    },
+    {
+      "id": "economist",
+      "name": "The Economist",
+      "region": "intl",
+      "site": "https://www.economist.com/finance-and-economics",
+      "ok": true,
+      "count": 4,
+      "fetched": 40
+    }
+  ],
+  "highlights": [
+    "5cedadb9d5",
+    "9ba65f71df",
+    "0ebc7dc370",
+    "d271563816",
+    "fbaf2040dc"
+  ],
+  "items": [
+    {
+      "id": "7befccebf2",
+      "title": "机构把脉2027：配置转向“红利打底” AI从“估值扩张”走向“盈利兑现”",
+      "link": "https://stock.eastmoney.com/news/11215,202701023969962327.html",
+      "source": "东方财富",
+      "sourceId": "eastmoney",
+      "region": "cn",
+      "publishedAt": "2027-01-02T05:02:04.000Z",
+      "summary": "公募基金2027年年度策略会于近期密集登场，各家机构对2027年市场的判断陆续公开。 较为普遍的观点认为，2025年年末至2026年上半年的行情，很可能是中国经济新旧周期转换过程中的一轮过渡性行情。随着供给周期跨过拐点，中国经济正在建立新的供需均衡。 在已披露的机构观点中，AI仍被视为2027年股票市场最重要的产业变量，其投资逻辑正从“资…",
+      "topics": [
+        "金融行业",
+        "创投融资"
+      ],
+      "image": "https://np-newspic.dfcfw.com/download/D25437144255738497376_w690h389.jpg"
+    },
+    {
+      "id": "cd206a2b32",
+      "title": "2027年A股怎么走？多家公募发声！重回“阿尔法时代” 静待“防守反击”",
+      "link": "https://stock.eastmoney.com/news/11215,202701023969958995.html",
+      "source": "东方财富",
+      "sourceId": "eastmoney",
+      "region": "cn",
+      "publishedAt": "2027-01-02T04:27:56.000Z",
+      "summary": "经过2026年下半年的调整与估值消化，多家公募机构对新一年权益市场的赔率与中长期性价比持中性偏积极态度。 有分析指出，2027年权益投资将告别简单押注单一“贝塔”，转向更精细的“阿尔法”挖掘，盈利修复范围有望进一步扩散。近年来备受瞩目的AI板块分歧已现，多名基金经理的关注点趋于由硬件扩张转向应用兑现，与此同时，国产替代与内需修复也被共同“…",
+      "topics": [
+        "市场行情",
+        "金融行业",
+        "创投融资"
+      ],
+      "image": "https://np-newspic.dfcfw.com/download/D25437144255738497376_w690h389.jpg"
+    },
+    {
+      "id": "5cedadb9d5",
+      "title": "黑天鹅来袭 加密货币集体跳水！9.35万人突然爆仓！",
+      "link": "https://futures.eastmoney.com/news/11233,202701023969958834.html",
+      "source": "东方财富",
+      "sourceId": "eastmoney",
+      "region": "cn",
+      "publishedAt": "2027-01-02T04:26:00.000Z",
+      "summary": "黑天鹅事件，突袭全球市场！ 1月2日盘中，加密货币市场集体跳水，截至券商中国记者发稿，比特币24小时内下跌4.86%，价格跌破4.7万美元关口；狗狗币跌超5%，BNB跌超4%，以太坊、Solana跌超3.80%，XRP跌2.77%。 CoinGlass数据统计，最近24小时，加密货币全网爆仓人数达到9.35万人，爆仓总金额为4.71亿美元…",
+      "topics": [
+        "市场行情",
+        "金融行业",
+        "加密货币"
+      ],
+      "image": "https://np-newspic.dfcfw.com/download/D22139217609918451712_w543h808.jpg"
+    },
+    {
+      "id": "42e78c0b8c",
+      "title": "莫德纳涨764%领衔2026年美股十大牛股！2027年华尔街和科技圈十大预测出炉",
+      "link": "https://stock.eastmoney.com/news/11228,202701023969956196.html",
+      "source": "东方财富",
+      "sourceId": "eastmoney",
+      "region": "cn",
+      "publishedAt": "2027-01-02T04:20:47.000Z",
+      "summary": "2026年，美股告别了过去几年一路高歌猛进的行情。尽管标普500、纳指和道指连续第四年上涨，但全年涨幅均创下2022年以来新低。 曾经的AI行情“旗手”英伟达全年股价下跌27.69%，市值较历史峰值蒸发逾2.5万亿美元，苹果则以4.9万亿美元市值重新登顶全球上市公司榜首。 莫德纳凭借癌症疫苗研发进展大涨764.7%，成为年度涨幅冠军；AI…",
+      "topics": [
+        "市场行情",
+        "公司财报"
+      ],
+      "image": "https://np-newspic.dfcfw.com/download/D22139213865886097409_w941h1672.jpg"
+    },
+    {
+      "id": "dc646753ea",
+      "title": "3家科创板公司提前预告2026年业绩！下周2股解禁比例超50%",
+      "link": "https://stock.eastmoney.com/news/11134,202701023969955852.html",
+      "source": "东方财富",
+      "sourceId": "eastmoney",
+      "region": "cn",
+      "publishedAt": "2027-01-02T04:08:00.000Z",
+      "summary": "下一周解禁市值超500亿元。 3家科创板公司预告全年业绩 据证券时报·数据宝统计，目前有3家科创板公司提前对2026年业绩进行预告，分别为羲禾科技、傲拓科技、泰金新能。 羲禾科技业绩预增。预测2026年净利润6.32亿元—7.72亿元，较上年同期净利润变化约为260%—340%。2026年全年业绩预计将保持较高增长，主要系公司作为行业领先…",
+      "topics": [
+        "市场行情",
+        "公司财报",
+        "金融行业"
+      ],
+      "image": "https://np-newspic.dfcfw.com/download/D22139213804758310912_w1018h653.jpg"
+    },
+    {
+      "id": "b358ec61b7",
+      "title": "Asian Stocks to Face Pressure, Dollar May Gain on Iran: Analysts",
+      "link": "https://www.bloomberg.com/news/articles/2027-01-02/asian-stocks-to-face-pressure-dollar-may-gain-on-iran-analysts",
+      "source": "Bloomberg",
+      "sourceId": "bloomberg",
+      "region": "intl",
+      "publishedAt": "2027-01-02T04:07:10.000Z",
+      "summary": "Asian stocks are expected to face a selloff when they open on Monday after the latest US-Israel attack on Iran, and the impact of the strike on the oil market is likely t…",
+      "topics": [
+        "市场行情"
+      ],
+      "image": ""
+    },
+    {
+      "id": "6b680aa2ab",
+      "title": "2026年A股新股首日零破发 频准激光单签浮盈48.26万元居首",
+      "link": "https://stock.eastmoney.com/news/11134,202701023969955554.html",
+      "source": "东方财富",
+      "sourceId": "eastmoney",
+      "region": "cn",
+      "publishedAt": "2027-01-02T04:04:23.000Z",
+      "summary": "2026年A股新股上市首日收盘零破发，68股的首日收盘单签浮盈过万元，占比超四成。 澎湃新闻根据Wind数据统计，2026年共有146家企业在A股挂牌上市，首日收盘价均高于发行价。其中，68只新股的单签（沪深新股每签500股，北交所新股每签100股）浮盈超过万元（以首日收盘价计算，下同），占比46.58%。 与2025年相比，2026年A…",
+      "topics": [
+        "市场行情",
+        "公司财报",
+        "金融行业"
+      ],
+      "image": "https://np-newspic.dfcfw.com/download/D22139213335750709248_w662h245.jpg"
+    },
+    {
+      "id": "caccb1b164",
+      "title": "2026年券商金股年度排名出炉 仅3家正收益 1月金股名单同步亮相",
+      "link": "https://stock.eastmoney.com/news/11134,202701023969955791.html",
+      "source": "东方财富",
+      "sourceId": "eastmoney",
+      "region": "cn",
+      "publishedAt": "2027-01-02T04:03:00.000Z",
+      "summary": "2026年券商金股“成绩单”正式揭晓。在指数震荡的复杂环境下，中泰证券、平安证券、天风证券3家机构凭借逾一成的年度超额收益排名前三。 进入2027年，首批1月金股名单密集出炉。数据显示，12家券商合计覆盖112只个股，美的集团获4家机构联袂推荐居首，可选消费与高端制造成为机构布局的主战场。 展望开年行情，卖方机构达成高度共识，市场大概率将…",
+      "topics": [
+        "市场行情",
+        "金融行业",
+        "消费商业"
+      ],
+      "image": "https://np-newspic.dfcfw.com/download/D22139213781110824960_w818h1394.jpg"
+    },
+    {
+      "id": "ee0ae3a4db",
+      "title": "2026年大宗商品盘点：布油涨48%领跑 黄金跌超17% 白银跌逾四成垫底",
+      "link": "https://futures.eastmoney.com/news/11233,202701023969956219.html",
+      "source": "东方财富",
+      "sourceId": "eastmoney",
+      "region": "cn",
+      "publishedAt": "2027-01-02T04:01:21.000Z",
+      "summary": "2026年，全球大宗商品市场的行情较上一年发生了戏剧性反转。 据数据统计，在选取的29个国内外主要大宗商品行情标的中，2026年共有12个上涨、16个下跌、1个持平。其中，布伦特原油以48.01%的涨幅领涨，现货白银则以40.98%的跌幅垫底。 2025年还风光无限的贵金属遭遇重挫，黄金在2026年年初创下历史新高后一路下行，2026年全…",
+      "topics": [
+        "市场行情"
+      ],
+      "image": "https://np-newspic.dfcfw.com/download/D22139214030210011136_w1024h1411.jpg"
+    },
+    {
+      "id": "d81c0f6e93",
+      "title": "Indian Airlines Face Disruptions as Iran Conflict Flares Up",
+      "link": "https://www.bloomberg.com/news/articles/2027-01-02/indian-airlines-face-disruptions-as-iran-conflict-flares-up",
+      "source": "Bloomberg",
+      "sourceId": "bloomberg",
+      "region": "intl",
+      "publishedAt": "2027-01-02T03:45:19.000Z",
+      "summary": "India’s two largest carriers, IndiGo and Air India Ltd., said Saturday that airspace restrictions amid renewed conflict in the Middle East were disrupting some of their i…",
+      "topics": [
+        "消费商业"
+      ],
+      "image": ""
+    },
+    {
+      "id": "57ef5b0ed9",
+      "title": "从狂飙到清算：资不抵债、无人重整 恒大地产集团正式破产",
+      "link": "https://money.eastmoney.com/news/11261,202701023969950431.html",
+      "source": "东方财富",
+      "sourceId": "eastmoney",
+      "region": "cn",
+      "publishedAt": "2027-01-02T03:04:56.000Z",
+      "summary": "历经五年多债务风险化解，恒大地产集团有限公司（下称“恒大地产集团”）正式破产。 全国企业破产重整案件信息网显示，2026年12月31日，广东省广州市中级人民法院（下称“广州中院”）发布公告，该院于2026年8月21日裁定受理恒大地产集团破产清算一案，并指定清算组担任恒大地产集团有限公司管理人（下称“管理人”）。 根据专项审计和管理人实际清…",
+      "topics": [
+        "公司财报",
+        "房地产"
+      ],
+      "image": "https://np-newspic.dfcfw.com/download/D25437144255738497376_w690h389.jpg"
+    },
+    {
+      "id": "15c9050381",
+      "title": "以色列声称伊朗最高领袖已身亡 尚无法确认",
+      "link": "https://finance.eastmoney.com/news/1351,202701023969949275.html",
+      "source": "东方财富",
+      "sourceId": "eastmoney",
+      "region": "cn",
+      "publishedAt": "2027-01-02T03:03:37.000Z",
+      "summary": "美国媒体1日报道说，以色列声称伊朗最高领袖穆杰塔巴·哈梅内伊已身亡，但尚无法确认。 报道援引一名美国高级官员的话表示，以色列告诉美国，它认为穆杰塔巴已在袭击中身亡，但目前没有办法确认。“如果他当时在那栋建筑里，他就死了。那栋建筑被夷平了。”该美国官员说。 相关报道 特朗普称尚无法确认伊朗最高领袖及革命卫队负责人是否死亡 当地时间1月1日晚…",
+      "topics": [
+        "综合"
+      ],
+      "image": "https://np-newspic.dfcfw.com/download/D25337858384022282526_w690h180.jpg"
+    },
+    {
+      "id": "281f15d5b4",
+      "title": "融资热、产业冷 固态电池“2027年量产”恐难兑现",
+      "link": "https://finance.eastmoney.com/news/11158,202701023969946263.html",
+      "source": "东方财富",
+      "sourceId": "eastmoney",
+      "region": "cn",
+      "publishedAt": "2027-01-02T02:47:40.000Z",
+      "summary": "一级市场抢着押注固态电池的未来，产业端却还在为良率、成本和交付发愁。这种反差，是当前固态电池产业最真实的写照。 2026年12月26日，北京卫蓝新能源（下称“卫蓝新能源”）宣布完成约20亿元Pre-IPO轮融资，投资方包括锡创投、中国石油昆仑资本、工银资本、粤财创投等十余家国资与产业资本。若后续上市顺利，这家由中科院物理所陈立泉院士联合创…",
+      "topics": [
+        "公司财报",
+        "创投融资"
+      ],
+      "image": "https://np-newspic.dfcfw.com/download/D25437144255738497376_w690h389.jpg"
+    },
+    {
+      "id": "1adff189c2",
+      "title": "AI监管风向大变？美国候任众议长呼吁暂停前沿AI模型开发",
+      "link": "https://finance.eastmoney.com/news/1354,202701023969946067.html",
+      "source": "东方财富",
+      "sourceId": "eastmoney",
+      "region": "cn",
+      "publishedAt": "2027-01-02T02:35:18.000Z",
+      "summary": "据媒体报道，美国候任众议院议长哈基姆·杰弗里斯（Hakeem Jeffries）日前呼吁暂停前沿人工智能（AI）模型的开发。 杰弗里斯在一场采访中表示，“我们应当放缓并暂停这类先进模型的研发，直到我们能够确保将美国人民和全人类的安全置于核心位置”。 杰弗里斯表示，近年不受约束的 AI 开发，已经引发多起模型失控事件。他还表示，自己密切关注…",
+      "topics": [
+        "综合"
+      ],
+      "image": "https://np-newspic.dfcfw.com/download/D25437144255738497376_w690h389.jpg"
+    },
+    {
+      "id": "22ed9bb671",
+      "title": "三部门联合印发《网络交易小程序平台合规经营指引》",
+      "link": "https://finance.eastmoney.com/news/1350,202701023969944248.html",
+      "source": "东方财富",
+      "sourceId": "eastmoney",
+      "region": "cn",
+      "publishedAt": "2027-01-02T02:32:09.000Z",
+      "summary": "记者今天（2日）了解到，市场监管总局、税务总局、国家网信办联合印发《网络交易小程序平台合规经营指引》（以下简称《指引》），为小程序平台经营者的规范化发展提供了明确的制度框架和行为准则。 《指引》根据《中华人民共和国电子商务法》《中华人民共和国消费者权益保护法》《网络交易监督管理办法》《网络交易平台规则监督管理办法》等有关规定，对网络交易小…",
+      "topics": [
+        "宏观政策",
+        "消费商业"
+      ],
+      "image": "https://np-newspic.dfcfw.com/download/D25157111077243861550_w1280h5116_o.jpg"
+    },
+    {
+      "id": "794f9f7099",
+      "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+      "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceId": "marketwatch",
+      "region": "intl",
+      "publishedAt": "2027-01-02T02:26:00.000Z",
+      "summary": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
+      "topics": [
+        "市场行情",
+        "加密货币"
+      ],
+      "image": "https://images.mktw.net/im-46905603"
+    },
+    {
+      "id": "bb80038e2f",
+      "title": "黑天鹅突袭！比特币、多只个股暗盘直线跳水",
+      "link": "https://finance.eastmoney.com/news/1345,202701023969943285.html",
+      "source": "东方财富",
+      "sourceId": "eastmoney",
+      "region": "cn",
+      "publishedAt": "2027-01-02T02:22:54.000Z",
+      "summary": "没想到新年的第二天，特朗普就搞出了一个黑天鹅事件。 1月2日，比特币、多只个股暗盘直线跳水。 消息面上，美国和以色列对伊朗各地发动新一轮空袭，让这场已持续近一年、曾使该地区陷入动荡却未能迫使德黑兰政府屈服的冲突再度燃起。 伊朗官方媒体报道称，德黑兰、伊斯法罕和马什哈德等全国多地传出爆炸声。努尔新闻社则报道称，伊朗已对美国在该地区的军事基地…",
+      "topics": [
+        "市场行情",
+        "加密货币"
+      ],
+      "image": "https://np-newspic.dfcfw.com/download/D25714861608778075307_w672h768.jpg"
+    },
+    {
+      "id": "b4d042a2b2",
+      "title": "US and Israel Reignite Iran Conflict",
+      "link": "https://www.bloomberg.com/news/videos/2027-01-02/us-and-israel-reignite-iran-conflict-video",
+      "source": "Bloomberg",
+      "sourceId": "bloomberg",
+      "region": "intl",
+      "publishedAt": "2027-01-02T02:18:57.000Z",
+      "summary": "The US and Israel launched fresh airstrikes across Iran, reigniting a conflict that had thrust the region into turmoil but failed to force the government in Tehran to cap…",
+      "topics": [
+        "综合"
+      ],
+      "image": ""
+    },
+    {
+      "id": "00d5c278f6",
+      "title": "AI制药、出海兑现双主线发力 2027年医药行业能否迎来价值重估时刻？",
+      "link": "https://finance.eastmoney.com/news/1355,202701023969943655.html",
+      "source": "东方财富",
+      "sourceId": "eastmoney",
+      "region": "cn",
+      "publishedAt": "2027-01-02T02:13:46.000Z",
+      "summary": "2027年如期而至，科技行情主线也悄然生变，市场重心逐步进入AI应用兑现与商业化验证的新阶段。在此背景下，医药板块凭借“创新兑现+AI落地”的双重叙事，正成为机构重点关注的方向。 近日，海内外多家机构陆续发布医药行业2027年度展望，国产创新药海外III期读出、BD里程碑多重兑现等逻辑被看好。有机构认为，随着出海商业化价值持续释放，创新药…",
+      "topics": [
+        "市场行情"
+      ],
+      "image": "https://np-newspic.dfcfw.com/download/D25437144255738497376_w690h389.jpg"
+    },
+    {
+      "id": "1bfb124614",
+      "title": "美媒称以色列正在评估伊朗最高领袖是否在袭击死亡",
+      "link": "https://finance.eastmoney.com/news/1351,202701023969942447.html",
+      "source": "东方财富",
+      "sourceId": "eastmoney",
+      "region": "cn",
+      "publishedAt": "2027-01-02T02:13:15.000Z",
+      "summary": "美国《纽约时报》援引两名国防官员的话报道说，以色列正在评估伊朗最高领袖穆杰塔巴·哈梅内伊是否在美以首轮打击中死亡。 相关报道 特朗普称尚无法确认伊朗最高领袖及革命卫队负责人是否死亡 当地时间1月1日晚，美国总统特朗普称，美军袭击了一场据信有伊朗最高领袖和伊朗伊斯兰革命卫队负责人参加的会议。 特朗普声称，两人均已死亡的可能性为50%，甚至可…",
+      "topics": [
+        "综合"
+      ],
+      "image": "https://np-newspic.dfcfw.com/download/D25337858384022282526_w690h180.jpg"
+    },
+    {
+      "id": "3a0148f9bf",
+      "title": "伊朗前最高国家安全委员会秘书赛义德·贾利利在美以空袭中死亡",
+      "link": "https://finance.eastmoney.com/news/1345,202701023969941013.html",
+      "source": "东方财富",
+      "sourceId": "eastmoney",
+      "region": "cn",
+      "publishedAt": "2027-01-02T02:05:13.000Z",
+      "summary": "△伊朗前最高国家安全委员会秘书赛义德·贾利利（资料图） 当地时间2日凌晨，伊朗塔司尼姆通讯社报道称，伊朗前最高国家安全委员会秘书赛义德·贾利利在稍早前的美以对伊朗的空袭中死亡。 赛义德·贾利利曾于2007年至2013年期间担任伊朗最高国家安全委员会秘书。曾任伊朗核问题谈判代表、伊朗外交部副部长等职务。 伊朗官方目前未证实此消息。 （文章来…",
+      "topics": [
+        "综合"
+      ],
+      "image": "https://np-newspic.dfcfw.com/download/D25055445487517563956_w800h557.jpg"
+    },
+    {
+      "id": "4e671af49a",
+      "title": "被曝打包上传用户隐私数据 OpenAI回应：系程序错误 已存储但未使用 正分批删除",
+      "link": "https://finance.eastmoney.com/news/1345,202701023969940964.html",
+      "source": "东方财富",
+      "sourceId": "eastmoney",
+      "region": "cn",
+      "publishedAt": "2027-01-02T02:03:06.000Z",
+      "summary": "只发了一句“hi”，电脑上尚未提交的代码改动就被上传到了OpenAI的服务器。 1月1日，针对安全研究机构Mooth在测试ChatGPT桌面端时发现的这一情况，OpenAI Codex负责人蒂博·索蒂奥（Thibault Sottiaux，网名Tibo）回应称，2026年6月的一次更新引入了一个程序错误，导致即便用户关闭了数据分析功能，C…",
+      "topics": [
+        "综合"
+      ],
+      "image": "https://np-newspic.dfcfw.com/download/D25069694617409265062_w1024h1100.jpg"
+    },
+    {
+      "id": "5a74205d41",
+      "title": "利空突袭！英伟达、英特尔、SK海力士、闪迪直线跳水！美军使用GBU-43炸弹 伊朗果断回击",
+      "link": "https://stock.eastmoney.com/news/11228,202701023969941351.html",
+      "source": "东方财富",
+      "sourceId": "eastmoney",
+      "region": "cn",
+      "publishedAt": "2027-01-02T02:01:00.000Z",
+      "summary": "美伊局势突变！ 北京时间1月2日上午，受美国对伊朗发动袭击的影响，全球市场避险情绪升温，AI硬件股在暗盘市场全线跳水。截至发稿，英伟达、英特尔、SK海力士、闪迪跌超2%，美光科技跌近2%，迈威尔科技跌1.89%，康宁、超威半导体跌超1.50%。 市场分析人士指出，美伊冲突升级或推升氦气断供风险、抬高能源成本，直接压制AI硬件股盈利预期；通…",
+      "topics": [
+        "市场行情"
+      ],
+      "image": "https://np-newspic.dfcfw.com/download/D22139181628913815552_w1080h1325.jpg"
+    },
+    {
+      "id": "86ce5f6ebe",
+      "title": "美军正在为可能再袭古巴做准备，施压古巴同意“一系列全面要求”",
+      "link": "https://wallstreetcn.com/articles/3789386",
+      "source": "华尔街见闻",
+      "sourceId": "wallstreetcn",
+      "region": "cn",
+      "publishedAt": "2027-01-02T01:55:43.000Z",
+      "summary": "美军正调动军事装备，为对古巴第二轮打击做准备。 据新华社1月1日援引《华尔街日报》报道，美国官员透露，美军正调动进攻性军事装备，为总统特朗普一旦下令对古巴发动第二轮打击做准备。自2026年12月28日空袭古巴以来，特朗普政府已向哈瓦那提出“一系列全面要求”。 部分美方官员称，特朗普尚未就是否再次动武作出最终决定，仍希望为外交留出空间。新年…",
+      "topics": [
+        "综合"
+      ],
+      "image": ""
+    },
+    {
+      "id": "bedf4f3efd",
+      "title": "美国候任众议长呼吁暂停先进AI模型开发 五大科技巨头下月将罕见同时出席众议院听证会",
+      "link": "https://finance.eastmoney.com/news/1345,202701023969939376.html",
+      "source": "东方财富",
+      "sourceId": "eastmoney",
+      "region": "cn",
+      "publishedAt": "2027-01-02T01:49:49.000Z",
+      "summary": "据英国《金融时报》2日报道，即将出任众议院议长的众议院民主党领袖哈基姆杰弗里斯，呼吁暂停先进人工智能模型研发。 哈基姆杰弗里斯表示：“我们应当放缓并暂停这类先进模型的研发，直至将美国民众与全人类的安全摆在首要位置。”他同时称，正在密切关注市场上不断发酵的“人工智能泡沫”担忧。 报道称，哈基姆杰弗里斯希望将新一届民主党的监管思路，和近年来不…",
+      "topics": [
+        "综合"
+      ],
+      "image": "https://np-newspic.dfcfw.com/download/D25437144255738497376_w690h389.jpg"
+    },
+    {
+      "id": "1ed1cf706e",
+      "title": "特朗普宣称打击伊朗“十分成功” 将于美东时间2日早上9时召开新闻发布会 美媒：他新年前夜决定打击",
+      "link": "https://finance.eastmoney.com/news/1345,202701023969938536.html",
+      "source": "东方财富",
+      "sourceId": "eastmoney",
+      "region": "cn",
+      "publishedAt": "2027-01-02T01:45:24.000Z",
+      "summary": "美国总统特朗普1日在社交媒体上宣称，将于美国东部时间2日早上9时就对伊朗“十分成功的”打击召开新闻发布会。 据美国有线电视新闻网报道，三名知情人士称，美国总统特朗普当地时间2026年12月31日晚已决定重启对伊朗大规模军事打击，并于2027年1月1日向军方下达了最终指令。 值得注意的是，特朗普12月31日当晚在佛罗里达州海湖庄园参加跨年派…",
+      "topics": [
+        "综合"
+      ],
+      "image": "https://np-newspic.dfcfw.com/download/D25437144255738497376_w690h389.jpg"
+    },
+    {
+      "id": "a1a71a004e",
+      "title": "国产芯片大单来了！中国移动拟采购1.1万张阿里平头哥加速卡",
+      "link": "https://finance.eastmoney.com/news/1345,202701023969933216.html",
+      "source": "东方财富",
+      "sourceId": "eastmoney",
+      "region": "cn",
+      "publishedAt": "2027-01-02T01:26:34.000Z",
+      "summary": "阿里旗下平头哥，将迎大单！ 近期，中国移动发布2027年至2028年人工智能服务器（类CUDA生态）集中采购项目资格预审公告，拟采购1375台搭载平头哥PPU 1.5加速卡的人工智能服务器，对应加速卡总规模合计为1.1万张。 此次中国移动单独针对平头哥芯片开展集中采购，每台服务器均配置8张加速卡，其中：搭载144GB显存版本PPU 1.5…",
+      "topics": [
+        "综合"
+      ],
+      "image": "https://webquoteklinepic.eastmoney.com/GetPic.aspx?nid=1.600941&imageType=k&token=28dfeb41d35cc81d84b4664d7c23c49f&at=1"
+    },
+    {
+      "id": "9bb14479a1",
+      "title": "1月5日起国内航线燃油附加费将下调 买春运机票最多降低60元",
+      "link": "https://finance.eastmoney.com/news/1350,202701023969932479.html",
+      "source": "东方财富",
+      "sourceId": "eastmoney",
+      "region": "cn",
+      "publishedAt": "2027-01-02T01:12:33.000Z",
+      "summary": "记者从多家航空公司了解到，从1月5日起销售的国内航线机票，燃油附加费将进行下调，旅客购买春运机票最多可以降低60元。 调整后的国内航线燃油附加费收取标准为：800公里(含)以下航线每位成人旅客收取50元，800公里以上航线每位成人旅客收取90元，相较于调整前分别降低30元和60元。 元旦过后，即将进入春节购票高峰期，1月5日及以后购票最多…",
+      "topics": [
+        "综合"
+      ],
+      "image": "https://np-newspic.dfcfw.com/download/D25337858384022282526_w690h180.jpg"
+    },
+    {
+      "id": "2308dfc63a",
+      "title": "险资举牌明显降温：2026年全年仅12次 同比减少超六成",
+      "link": "https://stock.eastmoney.com/news/11215,202701023969931714.html",
+      "source": "东方财富",
+      "sourceId": "eastmoney",
+      "region": "cn",
+      "publishedAt": "2027-01-02T00:58:21.000Z",
+      "summary": "2026年，保险资金举牌上市公司的热度明显下降。 据澎湃新闻统计，中国保险行业协会网站披露显示，2026年全年险资共举牌上市公司股票12次（中国太保及相关子公司举牌中国神华合计1次），较2025年的34次减少超六成。 从举牌机构来看，2026年平安人寿最为活跃，共披露5次举牌，涉及农业银行（01288.HK）、招商银行（03968.HK）…",
+      "topics": [
+        "公司财报",
+        "金融行业"
+      ],
+      "image": "https://np-newspic.dfcfw.com/download/D25437144255738497376_w690h389.jpg"
+    },
+    {
+      "id": "a589bc4906",
+      "title": "2026年政策利率、LPR保持稳定 2027年调整空间几何",
+      "link": "https://finance.eastmoney.com/news/1352,202701023969935115.html",
+      "source": "东方财富",
+      "sourceId": "eastmoney",
+      "region": "cn",
+      "publishedAt": "2027-01-02T00:57:12.000Z",
+      "summary": "2026年政策利率保持稳定，同时贷款市场报价利率（LPR）连续19个月保持不变，2027年政策利率如何走成为市场关注热点。 “2026年LPR报价保持不动，背后是全年出口高增，以高技术制造业为代表的新质生产力领域增速显著加快，新旧动能转换持续推进，宏观经济保持稳中有进态势，逆周期调节紧迫性不高。这是2026年央行政策利率保持稳定，LPR报…",
+      "topics": [
+        "宏观政策",
+        "金融行业",
+        "国际贸易"
+      ],
+      "image": "https://np-newspic.dfcfw.com/download/D25437144255738497376_w690h389.jpg"
+    },
+    {
+      "id": "d9018e5d14",
+      "title": "美媒称伊朗最高领袖位于马什哈德的地堡遭袭",
+      "link": "https://finance.eastmoney.com/news/1351,202701023969930163.html",
+      "source": "东方财富",
+      "sourceId": "eastmoney",
+      "region": "cn",
+      "publishedAt": "2027-01-02T00:37:03.000Z",
+      "summary": "美国《纽约时报》1月1日报道称，伊朗最高领袖穆杰塔巴位于马什哈德的地堡遭到打击。伊斯兰革命卫队总司令瓦希迪当时与穆杰塔巴在一起。 东财图解·加点干货 （文章来源：新华社）",
+      "topics": [
+        "综合"
+      ],
+      "image": "https://np-newspic.dfcfw.com/download/D25337858384022282526_w690h180.jpg"
+    },
+    {
+      "id": "cf128af31e",
+      "title": "美以伊局势一文速览：美以重启对伊朗大规模空袭 伊朗展开毁灭性且果断的回击",
+      "link": "https://finance.eastmoney.com/news/1345,202701023969929292.html",
+      "source": "东方财富",
+      "sourceId": "eastmoney",
+      "region": "cn",
+      "publishedAt": "2027-01-02T00:31:43.000Z",
+      "summary": "当地时间2日凌晨，伊朗多地传出爆炸声。随后，美国总统特朗普、以色列国防军发言人先后证实，美以军队对伊朗发起联合军事打击。 特朗普证实对伊朗发动新一轮军事打击 美国总统特朗普声明称，美国动用导弹、航空力量和无人机，对伊朗发动了袭击，其规模在现代军事史上实属罕见。 以美打击行动首轮目标为伊军事资产 以色列国防军发言人办公室2日凌晨证实，以国防…",
+      "topics": [
+        "综合"
+      ],
+      "image": ""
+    },
+    {
+      "id": "88f79527ce",
+      "title": "美众议员说将提交针对特朗普的弹劾条款",
+      "link": "https://finance.eastmoney.com/news/1345,202701023969927770.html",
+      "source": "东方财富",
+      "sourceId": "eastmoney",
+      "region": "cn",
+      "publishedAt": "2027-01-02T00:30:16.000Z",
+      "summary": "美国众议员康纳1日在社交媒体发文说，正与众议员安杰拉·冈萨雷斯-托雷斯合作，后者将于1月3日提交针对美国总统特朗普的弹劾条款。 （文章来源：新华社）",
+      "topics": [
+        "综合"
+      ],
+      "image": "https://np-newspic.dfcfw.com/download/D25337858384022282526_w690h180.jpg"
+    },
+    {
+      "id": "c1ac3c24b6",
+      "title": "特朗普宣布对伊朗发动新一轮打击 以色列试图刺杀伊朗最高领袖 国际油价暗盘大涨",
+      "link": "https://finance.eastmoney.com/news/1345,202701023969925140.html",
+      "source": "东方财富",
+      "sourceId": "eastmoney",
+      "region": "cn",
+      "publishedAt": "2027-01-02T00:13:37.000Z",
+      "summary": "据新华社报道，美国总统特朗普1日在社交媒体发文宣布，美国对伊朗发动了新一轮导弹和无人机打击。 特朗普声明称，美国动用导弹、航空力量和无人机，对伊朗发动了袭击，其规模在现代军事史上实属罕见。 此外，当地时间1月2日凌晨，据以色列12频道援引消息人士报道，以色列试图刺杀伊朗最高领袖穆杰塔巴·哈梅内伊。 国际油价暗盘突然大涨，截至6点52分，布…",
+      "topics": [
+        "市场行情"
+      ],
+      "image": "https://np-newspic.dfcfw.com/download/D25744043003472107321_w1080h339.jpg"
+    },
+    {
+      "id": "ab615252ea",
+      "title": "胖东来一年卖了近300亿！于东来晒业绩：努力践行共同富裕",
+      "link": "https://finance.eastmoney.com/news/1373,202701023969924838.html",
+      "source": "东方财富",
+      "sourceId": "eastmoney",
+      "region": "cn",
+      "publishedAt": "2027-01-02T00:04:27.000Z",
+      "summary": "1月1日，胖东来创始人于东来在个人社交账号公布2026年胖东来经营数据：胖东来集团2026年度累计销售额为292.16亿元，同比增长24.16%。 此前数据显示，2025年胖东来全年销售额235.31亿元，2024年胖东来全年销售数据为170亿元。 在各业态的销售额中，超市(包括许昌、新乡)占比仍最为突出，超160亿元，占总销售额的一半以…",
+      "topics": [
+        "公司财报",
+        "消费商业"
+      ],
+      "image": "https://np-newspic.dfcfw.com/download/D22139153351377620992_w1080h607.jpg"
+    },
+    {
+      "id": "9bde614789",
+      "title": "2026年A股分红融资画像：分红回购连续2年超2.7万亿元 1.16万亿元股权融资更“硬”",
+      "link": "https://stock.eastmoney.com/news/11134,202701023969920153.html",
+      "source": "东方财富",
+      "sourceId": "eastmoney",
+      "region": "cn",
+      "publishedAt": "2027-01-01T23:33:41.000Z",
+      "summary": "2026年，是“十五五”开局之年，也是资本市场顶层设计落子最密的一年。3月，“十五五”规划纲要获批，“加快建设金融强国”单独成节，资本市场投融资综合改革被写入其中；9月，《金融强国建设“十五五”规划》出台，成为首部以“金融强国”命名的国家级专项规划。政策框架既定，A股市场的投融资格局正在重塑。 分红回购：连续2年超2.7万亿元 作为稳市的…",
+      "topics": [
+        "市场行情",
+        "公司财报",
+        "创投融资"
+      ],
+      "image": "https://np-newspic.dfcfw.com/download/D25195163620579786656_w2400h992_o.jpg"
+    },
+    {
+      "id": "f609e53f92",
+      "title": "特朗普证实对伊朗发动新一轮军事打击",
+      "link": "https://finance.eastmoney.com/news/1345,202701023969919277.html",
+      "source": "东方财富",
+      "sourceId": "eastmoney",
+      "region": "cn",
+      "publishedAt": "2027-01-01T23:25:55.000Z",
+      "summary": "当地时间1月1日，美国总统特朗普在其社交媒体平台“真实社交”上发表声明，称当天晚间，美国动用导弹、航空力量和无人机对伊朗发动军事打击。 东财图解·加点干货 （文章来源：央视新闻）",
+      "topics": [
+        "综合"
+      ],
+      "image": "https://np-newspic.dfcfw.com/download/D25337858384022282526_w690h180.jpg"
+    },
+    {
+      "id": "ccf70bc536",
+      "title": "2026年ETF大变局！宽基“失血” 债券、行业主题ETF成增量主力",
+      "link": "https://stock.eastmoney.com/news/11215,202701023969921135.html",
+      "source": "东方财富",
+      "sourceId": "eastmoney",
+      "region": "cn",
+      "publishedAt": "2027-01-01T23:24:55.000Z",
+      "summary": "榜单年年改写，格局时时生变。 截至2026年12月31日，境内ETF基金管理总规模为5.57万亿元，同比上年下降0.45万亿元，降幅为7.53%；同期总份额却从约3.37万亿份增至3.93万亿份，增长16.55%；产品数量亦较2025年底增加了373只，达1775只。 其中，股票型ETF规模为3.32万亿元，债券型ETF规模为1.07万亿…",
+      "topics": [
+        "金融行业"
+      ],
+      "image": "https://np-newspic.dfcfw.com/download/D22139148084150214656_w1039h1462.jpg"
+    },
+    {
+      "id": "b7d1e20d9d",
+      "title": "美伊战事升级！国际油价大幅飙升",
+      "link": "https://futures.eastmoney.com/news/11233,202701023969921831.html",
+      "source": "东方财富",
+      "sourceId": "eastmoney",
+      "region": "cn",
+      "publishedAt": "2027-01-01T23:24:34.000Z",
+      "summary": "刚刚，美伊战事突然升级。 据央视新闻报道，当地时间1月1日，美国总统特朗普已下令对伊朗发动新一轮大规模空袭。一名了解此次军事行动的消息人士透露，美国国会议员已接到相关通知，军事打击已经展开。 受消息影响，布伦特原油期货暗盘涨超5%，报94.5美元/桶。2026年12月31日，特朗普高级安全官员开会商讨伊朗战争下一步行动后，油价上涨7%。布…",
+      "topics": [
+        "市场行情"
+      ],
+      "image": "https://webquoteklinepic.eastmoney.com/GetPic.aspx?nid=112.B00Y&imageType=k&token=28dfeb41d35cc81d84b4664d7c23c49f&at=1"
+    },
+    {
+      "id": "ea63a0f6dd",
+      "title": "华尔街见闻早餐FM-Radio | 2027年1月2日",
+      "link": "https://wallstreetcn.com/articles/3789378",
+      "source": "华尔街见闻",
+      "sourceId": "wallstreetcn",
+      "region": "cn",
+      "publishedAt": "2027-01-01T23:23:53.000Z",
+      "summary": "华见早安之声 市场概述 元旦假期，全球主要市场休市。1月1日，美股、美债市场休市，纽交所和纳斯达克将于1月4日恢复常规交易；欧洲、日本、韩国主要股市同日休市，A股、港股亦因元旦假期休市。 要闻精选 中国 中国商务部：坚决反对美国《2026年网联汽车安全法案》成法，中方将适时公布反制措施。 一针降价百万，“抗癌针”医保支付新标准落地实施…",
+      "topics": [
+        "市场行情",
+        "金融行业"
+      ],
+      "image": "https://wdl-wscn.awtmt.com/2ed0c8c8-fb82-499d-b81c-3fd1de114eae"
+    },
+    {
+      "id": "c5e1a344d0",
+      "title": "伊朗武装部队已向敌方目标发射导弹",
+      "link": "https://finance.eastmoney.com/news/1351,202701023969917028.html",
+      "source": "东方财富",
+      "sourceId": "eastmoney",
+      "region": "cn",
+      "publishedAt": "2027-01-01T23:13:16.000Z",
+      "summary": "当地时间1月2日，伊朗国家电视台称伊朗武装部队已向敌方目标发射导弹。 伊朗卫生部当天凌晨表示，全国所有医院及医疗中心均已进入高度戒备状态。各医科大学负责确保其下属医疗机构在人员、药品及医疗设备方面做好充分准备，并保障医疗服务持续开展。目前，整个医疗卫生系统正全力以赴为公众提供服务。 东财图解·加点干货 （文章来源：央视新闻）",
+      "topics": [
+        "综合"
+      ],
+      "image": "https://np-newspic.dfcfw.com/download/D25337858384022282526_w690h180.jpg"
+    },
+    {
+      "id": "e8bd139bd3",
+      "title": "美以发动新一轮空袭，预计将持续数天，镐山核设施遭打击，以媒称伊最高领袖已死亡",
+      "link": "https://wallstreetcn.com/articles/3789384",
+      "source": "华尔街见闻",
+      "sourceId": "wallstreetcn",
+      "region": "cn",
+      "publishedAt": "2027-01-01T22:56:32.000Z",
+      "summary": "当地时间1月2日凌晨，美国和以色列对伊朗发动新一轮空袭。 据央视新闻报道，美国官员表示，数十架美军军机参与了此次对伊朗的军事行动，这基本上是“史诗之怒”行动的重启。美国在这次行动中出动了多架B-1轰炸机，机上携带了极重的载荷。美国有线电视新闻网（CNN）报道称，美国和以色列此次对伊朗发动的联合军事行动预计将持续数日。 据新华社报道，伊朗最…",
+      "topics": [
+        "综合"
+      ],
+      "image": ""
+    },
+    {
+      "id": "35f9103448",
+      "title": "美伊局势升级！特朗普下令对伊发动新一轮空袭 伊朗强硬回击",
+      "link": "https://finance.eastmoney.com/news/1345,202701023969910226.html",
+      "source": "东方财富",
+      "sourceId": "eastmoney",
+      "region": "cn",
+      "publishedAt": "2027-01-01T22:42:05.000Z",
+      "summary": "据美国方面1月1日消息，美国和以色列官员称，美以军队当天对伊朗境内多个目标发动了袭击。 消息称，此次空袭发生在美国总统特朗普当天与其国家安全团队会面之后。一名美国官员透露，特朗普于2026年12月31日晚间决定恢复对伊朗的军事打击。 当天稍早时，美国方面消息称，特朗普12月31日同以色列总理埃森科特通话，讨论了伊朗相关议题。美国官员和知情…",
+      "topics": [
+        "综合"
+      ],
+      "image": "https://np-newspic.dfcfw.com/download/D22139153626327359488_w690h490.jpg"
+    },
+    {
+      "id": "7d90fa2b39",
+      "title": "英国正式开启“无烟世代”：2009年后出生者终身不得购买香烟",
+      "link": "https://finance.eastmoney.com/news/1355,202701023969907126.html",
+      "source": "东方财富",
+      "sourceId": "eastmoney",
+      "region": "cn",
+      "publishedAt": "2027-01-01T20:45:27.000Z",
+      "summary": "英国一项具有里程碑意义的烟草管制政策于2027年元旦正式生效。从今年开始，2009年1月1日及以后出生的人，无论未来年龄多大，都将被禁止在英国合法购买香烟及其他烟草制品。 这项被称为“无烟世代”的政策，是英国《烟草与电子烟法案》的核心内容。该法案于2026年4月29日获得王室批准，经过数月准备后，于2027年1月1日正式实施。 根据新规…",
+      "topics": [
+        "综合"
+      ],
+      "image": "https://np-newspic.dfcfw.com/download/D22139121141035503616_w1200h675.jpg"
+    },
+    {
+      "id": "73376f89ab",
+      "title": "Odd Lots: The Story of the Year That Was Overblown",
+      "link": "https://www.bloomberg.com/news/videos/2027-01-01/odd-lots-the-story-of-the-year-that-was-overblown",
+      "source": "Bloomberg",
+      "sourceId": "bloomberg",
+      "region": "intl",
+      "publishedAt": "2027-01-01T20:30:26.000Z",
+      "summary": "What’s the one story that was predicted to be the biggest headline of the year but fizzled out? Tracy Alloway and Joe Weisenthal weigh in on the annual Odd Lots AMA episo…",
+      "topics": [
+        "综合"
+      ],
+      "image": ""
+    },
+    {
+      "id": "0abc08e319",
+      "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+      "link": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceId": "marketwatch",
+      "region": "intl",
+      "publishedAt": "2027-01-01T20:30:00.000Z",
+      "summary": "“After we married, we both started saving for retirement.”",
+      "topics": [
+        "综合"
+      ],
+      "image": "https://images.mktw.net/im-73359758"
+    },
+    {
+      "id": "6c04c6d5ac",
+      "title": "科技巨头将与美国会对峙最明确信号！民主党候任众议长呼吁暂停先进AI模型开发",
+      "link": "https://wallstreetcn.com/articles/3789381",
+      "source": "华尔街见闻",
+      "sourceId": "wallstreetcn",
+      "region": "cn",
+      "publishedAt": "2027-01-01T20:13:50.000Z",
+      "summary": "2027年开年，即将接掌国会的美国民主党人就放出收紧人工智能（AI）领域监管的风声。 据《金融时报》于美东时间1月1日周五刊发的采访，美国众议院候任议长杰弗里斯（Hakeem Jeffries）呼吁AI企业暂停开发先进模型，直至能够将美国民众与人类安全置于首位。这位纽约州民主党人表示：“我们需要放慢这些先进模型的开发，并暂停它们，直到我们…",
+      "topics": [
+        "综合"
+      ],
+      "image": ""
+    },
+    {
+      "id": "d436804be9",
+      "title": "1月“金股”出炉！这些股票被看好 2只标的关注度最高",
+      "link": "https://stock.eastmoney.com/news/11134,202701013969884051.html",
+      "source": "东方财富",
+      "sourceId": "eastmoney",
+      "region": "cn",
+      "publishedAt": "2027-01-01T20:07:55.000Z",
+      "summary": "数据显示，截至中国证券报记者发稿时，已有90只标的入围券商2027年1月“金股”组合。从推荐频次看，美的集团、恒立液压2只标的关注度最高。 展望A股2027年开年走势，业内人士预计，行情或以震荡筑底及结构性修复为主，考虑到险资及公募基金的配置意愿有望边际改善，掣肘“春季躁动”行情的因素将进一步减弱；港股近期尽管有所反弹，但压制市场表现的因…",
+      "topics": [
+        "市场行情",
+        "金融行业"
+      ],
+      "image": "https://np-newspic.dfcfw.com/download/D25437144255738497376_w690h389.jpg"
+    },
+    {
+      "id": "e5f12695ac",
+      "title": "A股业绩利好！多家公司2026年业绩表现不俗 最高预增340%",
+      "link": "https://stock.eastmoney.com/news/11134,202701013969893266.html",
+      "source": "东方财富",
+      "sourceId": "eastmoney",
+      "region": "cn",
+      "publishedAt": "2027-01-01T19:22:01.000Z",
+      "summary": "A股2026年全年业绩预告陆续披露，上市公司全年经营成果逐步浮出水面。 近日，亿纬锂能、明阳电气等多家公司披露2026年全年业绩预告。其中，羲禾科技此前在上市公告书中披露，预计2026年度营业收入同比增长252.61%至330.97%；归属于母公司所有者的净利润同比增长260%至340%，净利润增幅上限暂时居首。 数据显示，截至2027年…",
+      "topics": [
+        "市场行情",
+        "公司财报"
+      ],
+      "image": "https://np-newspic.dfcfw.com/download/D25437144255738497376_w690h389.jpg"
+    },
+    {
+      "id": "aedcc755df",
+      "title": "纽约州AI安全新规正式生效！OpenAI、Anthropic等巨头须在72小时内报告重大事故",
+      "link": "https://finance.eastmoney.com/news/1354,202701023969902848.html",
+      "source": "东方财富",
+      "sourceId": "eastmoney",
+      "region": "cn",
+      "publishedAt": "2027-01-01T18:31:20.000Z",
+      "summary": "当地时间周五，纽约州《负责任人工智能安全与教育法案》(RAISE Act)正式生效，要求在该州运营的前沿AI模型开发商在发生重大安全事故后72小时内向州政府报告，并在发布新模型或对现有模型进行重大修改时公布透明度报告。 这项法律是美国州级政府较早针对前沿AI模型制定的安全监管措施之一。纽约州州长凯西·霍楚尔当天表示，开发全球最强大的技术…",
+      "topics": [
+        "综合"
+      ],
+      "image": "https://np-newspic.dfcfw.com/download/D25437144255738497376_w690h389.jpg"
+    },
+    {
+      "id": "a9fdd98860",
+      "title": "Meta租用谷歌TPU，替掉了多少英伟达订单？",
+      "link": "https://wallstreetcn.com/articles/3789380",
+      "source": "华尔街见闻",
+      "sourceId": "wallstreetcn",
+      "region": "cn",
+      "publishedAt": "2027-01-01T18:11:54.000Z",
+      "summary": "Meta大举租用谷歌AI芯片，正在给英伟达的AI芯片霸权带来新的竞争压力。但这是否意味着英伟达已经丢失了Meta的订单？ 目前公开信息尚不足以得出这一结论。Meta已同意租用谷歌与黑石支持的合资企业Crux AI 2027年大部分TPU算力，另有与谷歌云的算力租赁安排正在推进。相关交易规模可能达到数百亿美元，显示Meta正加快AI算力供应…",
+      "topics": [
+        "公司财报"
+      ],
+      "image": ""
+    },
+    {
+      "id": "a077cb3fc2",
+      "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+      "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceId": "marketwatch",
+      "region": "intl",
+      "publishedAt": "2027-01-01T18:04:00.000Z",
+      "summary": "January can be a good time for investors to get healthy discounts on quality stocks",
+      "topics": [
+        "市场行情",
+        "创投融资"
+      ],
+      "image": "https://images.mktw.net/im-09217129"
+    },
+    {
+      "id": "c45fe5c2fd",
+      "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+      "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceId": "marketwatch",
+      "region": "intl",
+      "publishedAt": "2027-01-01T18:00:00.000Z",
+      "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
+      "topics": [
+        "综合"
+      ],
+      "image": "https://images.mktw.net/im-88187690"
+    },
+    {
+      "id": "5f6db799b8",
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceId": "marketwatch",
+      "region": "intl",
+      "publishedAt": "2027-01-01T17:45:00.000Z",
+      "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+      "topics": [
+        "金融行业"
+      ],
+      "image": "https://images.mktw.net/im-88436405"
+    },
+    {
+      "id": "a758157719",
+      "title": "中国移动万卡集采点名平头哥：两档显存对应四种整机配置，交付责任压向整机厂",
+      "link": "https://wallstreetcn.com/articles/3789379",
+      "source": "华尔街见闻",
+      "sourceId": "wallstreetcn",
+      "region": "cn",
+      "publishedAt": "2027-01-01T17:23:21.000Z",
+      "summary": "中国移动启动平头哥八卡服务器资格预审，1375台订单不仅考验整机厂的芯片适配能力，也将检验其从硬件组装到机房交付的全链条能力。 此前公布的配置表显示，两档显存对应四种风冷、液冷及卡间互联组合，部分带宽要求甚至出现反差；交付文件还明确了液冷接口改装、现场调试的责任归属。与此同时，过往服务器销售记录在技术评分草案中最高占18分，可能拉开厂商竞…",
+      "topics": [
+        "公司财报"
+      ],
+      "image": ""
+    },
+    {
+      "id": "be8d1d3d65",
+      "title": "‘I don’t want to blow this opportunity’: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?",
+      "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceId": "marketwatch",
+      "region": "intl",
+      "publishedAt": "2027-01-01T17:22:00.000Z",
+      "summary": "“This is a luxury problem, I know.”",
+      "topics": [
+        "房地产",
+        "消费商业"
+      ],
+      "image": "https://images.mktw.net/im-75736016"
+    },
+    {
+      "id": "fd696a342c",
+      "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+      "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceId": "marketwatch",
+      "region": "intl",
+      "publishedAt": "2027-01-01T17:15:00.000Z",
+      "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+      "topics": [
+        "消费商业"
+      ],
+      "image": "https://images.mktw.net/im-13795157"
+    },
+    {
+      "id": "25d6f6fc4f",
+      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceId": "marketwatch",
+      "region": "intl",
+      "publishedAt": "2027-01-01T17:00:00.000Z",
+      "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+      "topics": [
+        "综合"
+      ],
+      "image": "https://images.mktw.net/im-88436405"
+    },
+    {
+      "id": "bdacda8240",
+      "title": "My friend of 35 years is obsessed with other people’s money. Should I end our friendship in the New Year?",
+      "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceId": "marketwatch",
+      "region": "intl",
+      "publishedAt": "2027-01-01T16:01:00.000Z",
+      "summary": "“We’re both married, and over the decades we’ve raised children.”",
+      "topics": [
+        "综合"
+      ],
+      "image": "https://images.mktw.net/im-00924947"
+    },
+    {
+      "id": "4cea01d570",
+      "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceId": "marketwatch",
+      "region": "intl",
+      "publishedAt": "2027-01-01T16:00:00.000Z",
+      "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+      "topics": [
+        "房地产"
+      ],
+      "image": "https://images.mktw.net/im-81259084"
+    },
+    {
+      "id": "8f6d090f26",
+      "title": "Hakeem Jeffries calls for pause of advanced AI models",
+      "link": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1",
+      "source": "FT Companies",
+      "sourceId": "ftcompanies",
+      "region": "intl",
+      "publishedAt": "2027-01-01T15:45:08.000Z",
+      "summary": "Incoming US House speaker tells FT that the priority should be the ‘safety of the American people and humanity’",
+      "topics": [
+        "综合"
+      ],
+      "image": ""
+    },
+    {
+      "id": "50a5d5efca",
+      "title": "D.E. Shaw’s Multistrategy Hedge Funds Soar Up to 35.5% in 2026",
+      "link": "https://www.bloomberg.com/news/articles/2027-01-01/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-2026",
+      "source": "Bloomberg",
+      "sourceId": "bloomberg",
+      "region": "intl",
+      "publishedAt": "2027-01-01T15:16:47.000Z",
+      "summary": "Multistrategy hedge fund giant D.E. Shaw & Co. notched one of its best annual gains last year while many of its peers were whipsawed by volatile bond markets and growing…",
+      "topics": [
+        "市场行情",
+        "金融行业"
+      ],
+      "image": ""
+    },
+    {
+      "id": "93c38de8d4",
+      "title": "Odd Lots: What's One Topic That Needs A Deep Dive?",
+      "link": "https://www.bloomberg.com/news/videos/2027-01-01/odd-lots-what-s-one-topic-that-needs-a-deep-dive",
+      "source": "Bloomberg",
+      "sourceId": "bloomberg",
+      "region": "intl",
+      "publishedAt": "2027-01-01T14:00:17.000Z",
+      "summary": "On this episode of Odd Lots, fans got to submit questions to Tracy Alloway and Joe Weisenthal. First up: What’s one topic Joe and Tracy would love to cover but don’t have…",
+      "topics": [
+        "综合"
+      ],
+      "image": ""
+    },
+    {
+      "id": "0ffcd19b11",
+      "title": "Ghana Picks Chinese Firm to Build $3 Billion Expressway",
+      "link": "https://www.bloomberg.com/news/articles/2027-01-01/ghana-picks-chinese-firm-to-build-3-billion-expressway",
+      "source": "Bloomberg",
+      "sourceId": "bloomberg",
+      "region": "intl",
+      "publishedAt": "2027-01-01T13:44:10.000Z",
+      "summary": "Ghana awarded contracts to China Railway No. 5 Engineering Group Co. to build a $3 billion expressway linking its two largest cities, as the West African nation steps up…",
+      "topics": [
+        "综合"
+      ],
+      "image": ""
+    },
+    {
+      "id": "26c01120a5",
+      "title": "Indian Companies Raise $33.9 Billion Under RBI’s Swap Window",
+      "link": "https://www.bloomberg.com/news/articles/2027-01-01/indian-companies-raise-33-9-billion-under-rbi-s-swap-window",
+      "source": "Bloomberg",
+      "sourceId": "bloomberg",
+      "region": "intl",
+      "publishedAt": "2027-01-01T12:04:56.000Z",
+      "summary": "Indian state-run companies and banks have raised $33.9 billion over seven months through a special central bank facility that reduced hedging costs on their overseas borr…",
+      "topics": [
+        "宏观政策",
+        "金融行业"
+      ],
+      "image": ""
+    },
+    {
+      "id": "2b624e8f32",
+      "title": "India Deploys Rescue Helicopters in Kashmir Avalanche",
+      "link": "https://www.bloomberg.com/news/videos/2027-01-01/india-deploys-rescue-helicopters-in-kashmir-avalanche-video",
+      "source": "Bloomberg",
+      "sourceId": "bloomberg",
+      "region": "intl",
+      "publishedAt": "2027-01-01T11:32:47.000Z",
+      "summary": "The Indian Air Force assists with rescue efforts, as the death toll rises from the Kashmir avalanche. (Source: Bloomberg)",
+      "topics": [
+        "综合"
+      ],
+      "image": ""
+    },
+    {
+      "id": "65b889efe9",
+      "title": "AI giants must rapidly report safety breaches under US states’ new laws",
+      "link": "https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1",
+      "source": "FT Companies",
+      "sourceId": "ftcompanies",
+      "region": "intl",
+      "publishedAt": "2027-01-01T11:17:08.000Z",
+      "summary": "Legislation in New York and Illinois takes effect as incoming Congress looks to tighten regulations governing the industry",
+      "topics": [
+        "综合"
+      ],
+      "image": ""
+    },
+    {
+      "id": "a6d485b07a",
+      "title": "Fiji to turn cemeteries into solar farms",
+      "link": "https://www.ft.com/content/aa8f8209-6896-411e-b60c-175417ec71b2?syn-25a6b1a6=1",
+      "source": "FT Companies",
+      "sourceId": "ftcompanies",
+      "region": "intl",
+      "publishedAt": "2027-01-01T11:00:09.000Z",
+      "summary": "City graveyards offer promising sites for power generation for industry, says minister",
+      "topics": [
+        "综合"
+      ],
+      "image": ""
+    },
+    {
+      "id": "be24886853",
+      "title": "US auto suppliers seek a future beyond the car industry as Trump tariffs bite",
+      "link": "https://www.ft.com/content/a39a715b-f113-4e21-9c59-83eb1c817cea?syn-25a6b1a6=1",
+      "source": "FT Companies",
+      "sourceId": "ftcompanies",
+      "region": "intl",
+      "publishedAt": "2027-01-01T11:00:09.000Z",
+      "summary": "Rising costs and fears of weak demand undermine the president’s drive to revive manufacturing",
+      "topics": [
+        "消费商业",
+        "国际贸易"
+      ],
+      "image": ""
+    },
+    {
+      "id": "75f9d33593",
+      "title": "The promise of AI in 2027",
+      "link": "https://www.ft.com/content/5e1d8142-226a-4f84-bcd9-d4bc7c91a498?syn-25a6b1a6=1",
+      "source": "FT Companies",
+      "sourceId": "ftcompanies",
+      "region": "intl",
+      "publishedAt": "2027-01-01T11:00:09.000Z",
+      "summary": "Frontier models are transforming science, if we can manage the risks",
+      "topics": [
+        "综合"
+      ],
+      "image": ""
+    },
+    {
+      "id": "a0a194286b",
+      "title": "美国加征关税，但高库存或抑制进口，上半年伦铜承压",
+      "link": "https://wallstreetcn.com/articles/3789357",
+      "source": "华尔街见闻",
+      "sourceId": "wallstreetcn",
+      "region": "cn",
+      "publishedAt": "2027-01-01T10:48:05.000Z",
+      "summary": "白宫宣布对精炼铜实施阶梯式关税，但高盛分析师认为美国前期累积了高库存缓冲垫，短期内未必能催生实质性的进口抢货潮，上半年伦铜价格因此面临承压格局。 华尔街见闻提及，美国将自2027年1月1日起对HS 7403阴极铜征收15%关税，并于2028年1月1日升至30%。 12月31日，据高盛分析师Adam Gillard发布的交易台快评及问答，名…",
+      "topics": [
+        "国际贸易"
+      ],
+      "image": ""
+    },
+    {
+      "id": "77488bf4b4",
+      "title": "Energy bills rise for millions as price cap jumps by 26%",
+      "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "sourceId": "bbc",
+      "region": "intl",
+      "publishedAt": "2027-01-01T10:43:50.000Z",
+      "summary": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
+      "topics": [
+        "综合"
+      ],
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cd7/live/e81d33e0-05c9-11f2-8bbd-7fc3ccdec2af.jpg"
+    },
+    {
+      "id": "230bf68c4d",
+      "title": "Indonesia Launches New Export System to Boost Trade Oversight",
+      "link": "https://www.bloomberg.com/news/articles/2027-01-01/indonesia-launches-new-export-system-to-boost-trade-oversight",
+      "source": "Bloomberg",
+      "sourceId": "bloomberg",
+      "region": "intl",
+      "publishedAt": "2027-01-01T10:06:54.000Z",
+      "summary": "Indonesia launched a new monitoring system for shipments of palm oil, coal and ferroalloys on Friday as it seeks to strengthen oversight of key commodity exports and capt…",
+      "topics": [
+        "市场行情",
+        "国际贸易"
+      ],
+      "image": ""
+    },
+    {
+      "id": "1b9dc86ecf",
+      "title": "China calls on AI developers to ‘control extreme risks’",
+      "link": "https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946?syn-25a6b1a6=1",
+      "source": "FT Companies",
+      "sourceId": "ftcompanies",
+      "region": "intl",
+      "publishedAt": "2027-01-01T09:18:00.000Z",
+      "summary": "Beijing publishes draft of its first comprehensive law governing the technology",
+      "topics": [
+        "综合"
+      ],
+      "image": ""
+    },
+    {
+      "id": "7fd2948076",
+      "title": "Energy bills are soaring - here are four things you can do",
+      "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "sourceId": "bbc",
+      "region": "intl",
+      "publishedAt": "2027-01-01T09:15:44.000Z",
+      "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+      "topics": [
+        "综合"
+      ],
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5f2/live/8b22ea40-ecab-11f1-aefe-a973a49fb758.jpg"
+    },
+    {
+      "id": "6a6c0cba6d",
+      "title": "The Odd Lots 2026 AMA Episode",
+      "link": "https://www.bloomberg.com/news/articles/2027-01-01/the-odd-lots-2026-ama-episode",
+      "source": "Bloomberg",
+      "sourceId": "bloomberg",
+      "region": "intl",
+      "publishedAt": "2027-01-01T09:00:17.000Z",
+      "summary": "Joe and Tracy answer listener questions.",
+      "topics": [
+        "综合"
+      ],
+      "image": ""
+    },
+    {
+      "id": "90749864d4",
+      "title": "It's now easier to end a subscription - here's how to do it",
+      "link": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "sourceId": "bbc",
+      "region": "intl",
+      "publishedAt": "2027-01-01T08:59:50.000Z",
+      "summary": "Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.",
+      "topics": [
+        "综合"
+      ],
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cab8/live/33a6f690-fa6f-11f1-840a-f72beed61013.jpg"
+    },
+    {
+      "id": "7cfd6504f8",
+      "title": "从“开门红”到“关门黑”！AI交易退潮，对冲基金或迎2022年以来最差年份",
+      "link": "https://wallstreetcn.com/articles/3789372",
+      "source": "华尔街见闻",
+      "sourceId": "wallstreetcn",
+      "region": "cn",
+      "publishedAt": "2027-01-01T08:29:22.000Z",
+      "summary": "随着近年来主导金融市场的AI交易开始瓦解，对冲基金正走向2022年科技股重挫以来表现最差的一年，行业收益对AI板块的高度依赖随之暴露。 研究机构PivotalPath数据显示，2026年前11个月，对冲基金平均收益率仅为4.7%。2026年下半年，AI相关股票遭遇猛烈抛售，基金经理随之蒙受亏损。对冲基金收益与AI股票指数的相关性目前已升至…",
+      "topics": [
+        "市场行情",
+        "公司财报",
+        "金融行业"
+      ],
+      "image": ""
+    },
+    {
+      "id": "543f3f6123",
+      "title": "全球主权基金2026年减配美国，加码亚洲市场，对华投资翻四倍",
+      "link": "https://wallstreetcn.com/articles/3789373",
+      "source": "华尔街见闻",
+      "sourceId": "wallstreetcn",
+      "region": "cn",
+      "publishedAt": "2027-01-01T08:25:15.000Z",
+      "summary": "全球主权财富基金及国有投资者的投向在2026年明显调整：投向美国的资金大幅回落，对中国的投资增至上年的四倍，亚洲其他市场和人工智能（AI）领域同步升温。 根据Global SWF周五（1月1日）发布的年度报告，主权财富基金及其他国有投资者2026年向美国投入1070亿美元，占全部投资额的35%，低于2025年创纪录的1320亿美元和48%…",
+      "topics": [
+        "金融行业"
+      ],
+      "image": ""
+    },
+    {
+      "id": "0ebc7dc370",
+      "title": "Chinese court declares Evergrande onshore unit bankrupt",
+      "link": "https://www.ft.com/content/5f54d767-743f-487e-995e-a39dcabebdfc?syn-25a6b1a6=1",
+      "source": "FT Companies",
+      "sourceId": "ftcompanies",
+      "region": "intl",
+      "publishedAt": "2027-01-01T08:16:17.000Z",
+      "summary": "Property developer, which defaulted on its offshore bonds in 2021, came to embody struggles of sector that drove much of China’s economy",
+      "topics": [
+        "宏观政策",
+        "市场行情",
+        "金融行业"
+      ],
+      "image": ""
+    },
+    {
+      "id": "9ba65f71df",
+      "title": "2026年，金银史诗级暴跌",
+      "link": "https://wallstreetcn.com/articles/3789370",
+      "source": "华尔街见闻",
+      "sourceId": "wallstreetcn",
+      "region": "cn",
+      "publishedAt": "2027-01-01T07:20:46.000Z",
+      "summary": "2026年，黄金和白银由年初的历史高位急转直下，以美元计的年度下跌金额双双创下纪录。加息预期、通胀压力、美元走强和获利资金撤离，终结了此前的涨势。 道琼斯市场数据显示，周四（2026年12月31日）收盘，Comex黄金2026全年下跌17.13%，报3584.70美元/盎司，创2013年以来最大年度跌幅。Comex白银全年重挫39.48%…",
+      "topics": [
+        "宏观政策",
+        "市场行情"
+      ],
+      "image": "https://wpimg-wscn.awtmt.com/6bff7776-bfe4-4d0a-b4bd-78f0bbc702db.jpeg"
+    },
+    {
+      "id": "c0fc4fd9b0",
+      "title": "Wall Street’s 2027 Risks to Watch Span AI Chaos to Debt Crisis",
+      "link": "https://www.bloomberg.com/news/articles/2027-01-01/wall-street-2027-risks-span-ai-oil-debt-bonds-trump",
+      "source": "Bloomberg",
+      "sourceId": "bloomberg",
+      "region": "intl",
+      "publishedAt": "2027-01-01T06:15:00.000Z",
+      "summary": "Wall Street has plenty of predictions for 2027. It’s the scenarios missing from those forecasts that may prove the most consequential.",
+      "topics": [
+        "市场行情"
+      ],
+      "image": ""
+    },
+    {
+      "id": "25c78a7fa8",
+      "title": "马斯克Grok 5发布，2.9万个智能体重建曼哈顿，科技投资人：Grok已跻身\"AI四强\"",
+      "link": "https://wallstreetcn.com/articles/3789368",
+      "source": "华尔街见闻",
+      "sourceId": "wallstreetcn",
+      "region": "cn",
+      "publishedAt": "2027-01-01T05:49:22.000Z",
+      "summary": "让AI写一个小游戏，已经不是什么稀奇事了。但如果让它把整个曼哈顿搬进电脑里呢？马斯克的Grok 5交出了一份这样的作业。 当地时间12月31日，马斯克旗下SpaceX超级智能部门（SpaceXSI）正式发布新一代旗舰模型Grok 5 Beta。 这款被官方定义为专为编程、工程和知识工作打造的旗舰模型，在多项核心指标上实现了惊人的跨越式增长…",
+      "topics": [
+        "综合"
+      ],
+      "image": "https://wpimg-wscn.awtmt.com/5fcf55bb-63dd-4964-bd9b-21a3334b4b15.png"
+    },
+    {
+      "id": "d06790418b",
+      "title": "韩国12月出口翻倍，芯片贡献近四分之三增量",
+      "link": "https://wallstreetcn.com/articles/3789369",
+      "source": "华尔街见闻",
+      "sourceId": "wallstreetcn",
+      "region": "cn",
+      "publishedAt": "2027-01-01T05:30:53.000Z",
+      "summary": "AI基础设施投资热潮推动韩国出口升至单月历史新高，半导体是最主要的增长来源，贸易顺差首次突破600亿美元。 韩国1月1日（周五）公布的数据显示，2026年12月出口额同比增长103.3%，达到1413亿美元。其中，半导体出口增长约258%，至744.5亿美元。据测算，芯片贡献了当月出口同比增量的近四分之三。 强劲出口为韩国创纪录的一年收官…",
+      "topics": [
+        "国际贸易"
+      ],
+      "image": ""
+    },
+    {
+      "id": "37d642af26",
+      "title": "跌宕起伏的2026--一文回顾过去12个月海外市场发生了什么？",
+      "link": "https://wallstreetcn.com/articles/3789365",
+      "source": "华尔街见闻",
+      "sourceId": "wallstreetcn",
+      "region": "cn",
+      "publishedAt": "2027-01-01T05:30:37.000Z",
+      "summary": "2026年，标普500指数全年上涨6%，但这条上涨之路远非坦途。全年有八个月收跌，却仍以年度上涨收官，这在标普历史上尚属首次。拉长时间轴来看，2026年真正主导市场的是三条主线：霍尔木兹海峡关闭引发的史上最大石油供应冲击、沃什执掌的美联储从降息转向加息，以及AI资本开支热潮撞上融资账单。 油价、美联储与AI建设争夺同一笔稀缺的美元，谁需要…",
+      "topics": [
+        "宏观政策",
+        "市场行情",
+        "创投融资"
+      ],
+      "image": "https://wpimg-wscn.awtmt.com/d3c23de6-bbc7-4dd1-aaba-303f1b95f67f.png"
+    },
+    {
+      "id": "329ef5decb",
+      "title": "Kering chief’s comments could breach code of ethics, experts say",
+      "link": "https://www.ft.com/content/f063ed3d-cbbb-4b74-b6e4-24da2a5fd0dc?syn-25a6b1a6=1",
+      "source": "FT Companies",
+      "sourceId": "ftcompanies",
+      "region": "intl",
+      "publishedAt": "2027-01-01T05:00:19.000Z",
+      "summary": "Luca de Meo called Gucci’s customers ‘crazies’ and its staff ‘depressed’ in a recent town hall",
+      "topics": [
+        "综合"
+      ],
+      "image": ""
+    },
+    {
+      "id": "e0e84a55aa",
+      "title": "Gucci puts a posh spin on the ‘prawn sandwich’ crisis",
+      "link": "https://www.ft.com/content/b93639d7-f57a-4c93-a54e-03868903eb49?syn-25a6b1a6=1",
+      "source": "FT Companies",
+      "sourceId": "ftcompanies",
+      "region": "intl",
+      "publishedAt": "2027-01-01T05:00:19.000Z",
+      "summary": "Chief executive Luca de Meo has let the cat out of the bag in bad-mouthing customers",
+      "topics": [
+        "公司财报"
+      ],
+      "image": ""
+    },
+    {
+      "id": "4f807cf0d3",
+      "title": "The cheap parts behind Cuba’s ‘very crude’ drone programme",
+      "link": "https://www.ft.com/content/8d3a855b-b053-4413-8759-54abc226d652?syn-25a6b1a6=1",
+      "source": "FT Companies",
+      "sourceId": "ftcompanies",
+      "region": "intl",
+      "publishedAt": "2027-01-01T05:00:19.000Z",
+      "summary": "Experts question the scale of the threat cited by Donald Trump to justify US strikes on Havana",
+      "topics": [
+        "市场行情"
+      ],
+      "image": ""
+    },
+    {
+      "id": "23f195b7b5",
+      "title": "Robotaxis to arrive in London in 2027",
+      "link": "https://www.ft.com/content/db1fcb3c-c373-4a75-8dc1-585df36610e9?syn-25a6b1a6=1",
+      "source": "FT Companies",
+      "sourceId": "ftcompanies",
+      "region": "intl",
+      "publishedAt": "2027-01-01T05:00:19.000Z",
+      "summary": "Long-awaited Transport for London guidance will pave the way for commercial driverless services early in the new year",
+      "topics": [
+        "综合"
+      ],
+      "image": ""
+    },
+    {
+      "id": "0f9c1450dc",
+      "title": "What’s next in fashion in 2027?",
+      "link": "https://www.ft.com/content/74521407-4af8-4424-a1e5-5a9f74e3291c?syn-25a6b1a6=1",
+      "source": "FT Companies",
+      "sourceId": "ftcompanies",
+      "region": "intl",
+      "publishedAt": "2027-01-01T05:00:09.000Z",
+      "summary": "From the race to dress AI’s newly minted billionaires to the return of the knee-length skirt and analogue, our writers on the big shifts set to define the year ahead",
+      "topics": [
+        "综合"
+      ],
+      "image": ""
+    },
+    {
+      "id": "c89da07a76",
+      "title": "Switzerland’s surplus bankers: unemployment in sector hits record high",
+      "link": "https://www.ft.com/content/51a1277d-bdf7-4604-a83d-5680abcfea41?syn-25a6b1a6=1",
+      "source": "FT Companies",
+      "sourceId": "ftcompanies",
+      "region": "intl",
+      "publishedAt": "2027-01-01T05:00:09.000Z",
+      "summary": "Collapse of Credit Suisse and adoption of AI reshape jobs market in one of world’s leading financial centres",
+      "topics": [
+        "宏观政策",
+        "金融行业"
+      ],
+      "image": ""
+    },
+    {
+      "id": "e70c560672",
+      "title": "The world in business for 2027",
+      "link": "https://www.ft.com/content/7d0859f6-6813-4a54-964d-371945b87c80?syn-25a6b1a6=1",
+      "source": "FT Companies",
+      "sourceId": "ftcompanies",
+      "region": "intl",
+      "publishedAt": "2027-01-01T05:00:09.000Z",
+      "summary": "Where power, profits and pressure points are likely to emerge across key sectors",
+      "topics": [
+        "公司财报"
+      ],
+      "image": ""
+    },
+    {
+      "id": "b0eeaf6d65",
+      "title": "Can AI defence hotshot Helsing keep up its impressive altitude?",
+      "link": "https://www.ft.com/content/348db46b-bfc7-4cfd-bcd9-645ad410cf29?syn-25a6b1a6=1",
+      "source": "FT Companies",
+      "sourceId": "ftcompanies",
+      "region": "intl",
+      "publishedAt": "2027-01-01T05:00:09.000Z",
+      "summary": "The European ‘neo prime’ looks expensive for a defence company, even for a maker of intelligent hardware",
+      "topics": [
+        "综合"
+      ],
+      "image": ""
+    },
+    {
+      "id": "2b111e098d",
+      "title": "British households on track to use just 6% less gas in 10 years in net zero blow",
+      "link": "https://www.ft.com/content/94a616ab-68a1-4012-b120-a9d334687a01?syn-25a6b1a6=1",
+      "source": "FT Companies",
+      "sourceId": "ftcompanies",
+      "region": "intl",
+      "publishedAt": "2027-01-01T05:00:09.000Z",
+      "summary": "Forecast poses questions for government’s strategy on heating and security of gas supplies",
+      "topics": [
+        "综合"
+      ],
+      "image": ""
+    },
+    {
+      "id": "39882b475b",
+      "title": "Pay for top cyber security chiefs surges 50% as AI threats mount",
+      "link": "https://www.ft.com/content/ce45d2a7-d097-4354-b521-0bc5d2c99e72?syn-25a6b1a6=1",
+      "source": "FT Companies",
+      "sourceId": "ftcompanies",
+      "region": "intl",
+      "publishedAt": "2027-01-01T05:00:09.000Z",
+      "summary": "Salaries stretch into millions of dollars as demand soars for protection against attacks",
+      "topics": [
+        "市场行情"
+      ],
+      "image": ""
+    },
+    {
+      "id": "79c02075a5",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "sourceId": "bbc",
+      "region": "intl",
+      "publishedAt": "2027-01-01T04:10:27.000Z",
+      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "topics": [
+        "消费商业",
+        "国际贸易"
+      ],
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg"
+    },
+    {
+      "id": "e24decb646",
+      "title": "Anthropic工程主管道歉：承认隐私处理失误，正在审查数据收集做法",
+      "link": "https://wallstreetcn.com/articles/3789367",
+      "source": "华尔街见闻",
+      "sourceId": "wallstreetcn",
+      "region": "cn",
+      "publishedAt": "2027-01-01T03:36:22.000Z",
+      "summary": "Anthropic工程主管Rahul Patil就公司隐私处理失误公开道歉，并承诺发布隐私原则、审查供应商和自身数据收集。与此同时，公司正面对数据误传和隐藏设备扫描两方面的争议，后者已进入司法程序。 Anthropic 1月1日在社交平台X上发帖称，Patil表示，团队过去几天深入排查了用户隐私与反欺诈系统，发现了一些错误。Anthrop…",
+      "topics": [
+        "综合"
+      ],
+      "image": "https://wpimg-wscn.awtmt.com/3326210a-7b11-493c-8e04-511c5e64cae2.png"
+    },
+    {
+      "id": "829d69c999",
+      "title": "特斯拉亮出第三代“擎天柱”，全程自主无遥控、手部灵巧丝滑，网友：“真实得像在骗人”",
+      "link": "https://wallstreetcn.com/articles/3789360",
+      "source": "华尔街见闻",
+      "sourceId": "wallstreetcn",
+      "region": "cn",
+      "publishedAt": "2027-01-01T03:25:20.000Z",
+      "summary": "2026年的最后一天，马斯克在社交媒体上放出了特斯拉迄今从未公开亮相的第三代人形机器人擎天柱（Optimus Gen 3）。 没有繁琐的发布会预热，特斯拉官方账号直接用一段实机演示视频刷屏了全球科技圈与资本市场。 画面中，这台新一代人形机器人不仅在绿茵场上踢起足球。 可以协作抬起笨重的沙发。 还能把杂货准确地分拣进箱子里。 随视频一同发布…",
+      "topics": [
+        "综合"
+      ],
+      "image": "https://wpimg-wscn.awtmt.com/5f228ca2-bbc9-466a-b68d-e8d9305376c4.png"
+    },
+    {
+      "id": "ee444050d5",
+      "title": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
+      "link": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
+      "source": "FT Companies",
+      "sourceId": "ftcompanies",
+      "region": "intl",
+      "publishedAt": "2027-01-01T03:19:36.000Z",
+      "summary": "US president’s decision draws rebuke from Mark Carney and threatens to inflame affordability crisis",
+      "topics": [
+        "国际贸易"
+      ],
+      "image": ""
+    },
+    {
+      "id": "14ff9a3653",
+      "title": "年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！",
+      "link": "https://wallstreetcn.com/articles/3782813",
+      "source": "华尔街见闻",
+      "sourceId": "wallstreetcn",
+      "region": "cn",
+      "publishedAt": "2027-01-01T03:19:17.000Z",
+      "summary": "本文来自华尔街见闻，欢迎下载APP查看更多",
+      "topics": [
+        "综合"
+      ],
+      "image": "https://wdl-wscn.awtmt.com/07aeb3e7-f4ca-4207-befb-c987b3dc7011"
+    },
+    {
+      "id": "20c9b111cc",
+      "title": "“手机式改款”失灵，2027车企重回长周期",
+      "link": "https://wallstreetcn.com/articles/3789366",
+      "source": "华尔街见闻",
+      "sourceId": "wallstreetcn",
+      "region": "cn",
+      "publishedAt": "2027-01-01T03:17:51.000Z",
+      "summary": "过去五年，中国汽车业跑得太快，快到我们几乎习惯了“一年改三回”的节奏、年年降价的硬件，以及装船出海就能赚回的毛利。 可走到2026年底，熟悉的剧本同时失灵了：前11个月国内乘用车少卖近500万辆，全行业利润率压到3.1%；车规内存一年暴涨超5倍，AI开始向汽车业“收税”；出口首破千万辆当口，欧盟封死混动配额，国内退税同步退坡。 曾经并肩狂…",
+      "topics": [
+        "宏观政策",
+        "市场行情",
+        "公司财报"
+      ],
+      "image": "https://wpimg-wscn.awtmt.com/084efe3b-d4b6-4881-8be7-c97ab7d48172.png"
+    },
+    {
+      "id": "eeb196e191",
+      "title": "四连涨强势收官！美元2026年涨超9%，创2015年来最强年度表现",
+      "link": "https://wallstreetcn.com/articles/3789358",
+      "source": "华尔街见闻",
+      "sourceId": "wallstreetcn",
+      "region": "cn",
+      "publishedAt": "2027-01-01T02:21:52.000Z",
+      "summary": "美元以逾十年来最佳年度表现结束2026年。鹰派美联储、流入AI投资的资本和阶段性避险需求共同推高美元，市场正在评估这轮涨势能否延续至2027年。 周四是2026年最后一个交易日，彭博美元现货指数上涨0.2%，连续第四个交易日走高，创2025年3月以来新高，12月累计涨幅超过2%。衡量美元兑一篮子货币的美元指数全年累涨9.32%，为2015…",
+      "topics": [
+        "宏观政策",
+        "市场行情"
+      ],
+      "image": "https://wpimg-wscn.awtmt.com/69a6f1aa-96cd-4ee2-8f55-7a869b53fa77.png"
+    },
+    {
+      "id": "f6fee25e78",
+      "title": "存储“年末翻车”：DDR5合约价跌近10%，NAND两个月挫逾20%",
+      "link": "https://wallstreetcn.com/articles/3789363",
+      "source": "华尔街见闻",
+      "sourceId": "wallstreetcn",
+      "region": "cn",
+      "publishedAt": "2027-01-01T02:09:45.000Z",
+      "summary": "受人工智能热潮推动而持续走高的内存芯片价格已经刹车，通用型DRAM停涨、主力产品DDR5转跌、NAND跌幅扩大，PC端需求疲软与库存高企正在传导至价格。 据韩国媒体《首尔经济日报》1月1日报道，市场研究机构DRAMeXchange数据显示，12月DDR5 16Gb芯片平均固定合约价为46美元，环比下跌9.8%。通用型DDR4合约价与上月持…",
+      "topics": [
+        "市场行情"
+      ],
+      "image": ""
+    },
+    {
+      "id": "752a68eefd",
+      "title": "断返佣、堵黑市，电车八年旧账集中到期",
+      "link": "https://wallstreetcn.com/articles/3789359",
+      "source": "华尔街见闻",
+      "sourceId": "wallstreetcn",
+      "region": "cn",
+      "publishedAt": "2027-01-01T02:06:44.000Z",
+      "summary": "作者 | 周智宇 2026年入冬以来，小红书和微博上密集冒出一类对比晒单。一张是二手车商发来的两三万元收车估价，另一张则是售后工位开出的五六万乃至十四万元动力电池维修报价。评论区点赞最高的一句自嘲写着，“当年省下的油钱，全攒着给电池当嫁妆了”。 发帖的大多是2018年前后购入第一批纯电车的老车主，或是刚跑满16万公里质保线的高里程用户。有…",
+      "topics": [
+        "综合"
+      ],
+      "image": "http://www.kdocs.cn/api/v3/office/copy/cGJxTDlUUHVWMzFFODZoN2tJaTVZSDNXUEl3azJIb0treE1QMXZrWXBhUzcrcnN3cFdwNU1kZXF0d3J6SHdySlRlcG5iM2Z3cktZK0V3b0cyanBpZmpnek1FZ3RjQ2orb1liMC84NGNIVVpoYVI5WFRjVGhzeWZCQTJCdm5SSjBKUEZ1cUVHSCtUcEF6MmJEWHRNTmN5T0ZtZk5zd2FRN1EzZWxnRnl0RExQWFZ3bXVHN3RvZmhMU1FCcXhjNE5uc0FTYlpnTHIzRzltVVg0S3QxZHg4MVd5dVhVd2FRa0lqNXZ2TVZFeFUxa21OdGN0U0lwbWY2dllVU0Y0RzFjVjB5azRXK2FUWit3PQ==/attach/object/6cc70b74902e03b67bd6d4c55df63062ecfc57c9"
+    },
+    {
+      "id": "3f9d7c8026",
+      "title": "广州中院裁定：恒大地产集团破产",
+      "link": "https://wallstreetcn.com/articles/3789362",
+      "source": "华尔街见闻",
+      "sourceId": "wallstreetcn",
+      "region": "cn",
+      "publishedAt": "2027-01-01T02:04:51.000Z",
+      "summary": "2026年12月31日，据全国企业破产重整案件信息网消息，广州中级人民法院发布的公告显示，法院于2026年8月21日裁定受理恒大地产集团有限公司破产清算一案，并指定清算组担任管理人。经专项审计及实际清查，恒大地产不能清偿到期债务，且资产不足以清偿全部债务，无人提出重整或和解申请。依照《中华人民共和国企业破产法》相关规定，广州中院于2026…",
+      "topics": [
+        "公司财报",
+        "房地产"
+      ],
+      "image": "https://wpimg-wscn.awtmt.com/48c5c703-0120-4852-9d62-83298078f98f.jpeg"
+    },
+    {
+      "id": "4eebaea9c3",
+      "title": "生活终将追上科技的速度",
+      "link": "https://wallstreetcn.com/articles/3789361",
+      "source": "华尔街见闻",
+      "sourceId": "wallstreetcn",
+      "region": "cn",
+      "publishedAt": "2027-01-01T02:03:33.000Z",
+      "summary": "作者 | 松壑 回顾2026年的中国科技，几乎每个月都有登上头条的理由。 机器人在春晚舞台上打醉拳，大模型公司接连发布新模型，新能源汽车的出口比2025年翻了一倍多。11月，全国高技术制造业增加值增长18.3%。 普通人的生活走得似乎慢得多，2026年11月，社会消费品零售总额只增长了0.5%。 科技与生活之间还有多远，深圳的保洁员龙开柳…",
+      "topics": [
+        "消费商业",
+        "国际贸易"
+      ],
+      "image": "https://wpimg-wscn.awtmt.com/e94f4216-6e30-434c-b3b4-06978b4bd91b.jpeg"
+    },
+    {
+      "id": "3db15282db",
+      "title": "美债年末大抛售，10年期收益率逼近5.2%，创1999年来最高年终水平",
+      "link": "https://wallstreetcn.com/articles/3789356",
+      "source": "华尔街见闻",
+      "sourceId": "wallstreetcn",
+      "region": "cn",
+      "publishedAt": "2027-01-01T01:36:05.000Z",
+      "summary": "2026年最后一个交易日，美国国债遭遇集中抛售，短期与长期收益率同步大幅上行。 12月31日，2年期至30年期所有主要美债收益率至少上行10个基点。10年期美债收益率大幅上行11基点，逼近5.2%，创下1999年以来的最高年终水平。 WisdomTree指出，10年期美债今年停留在5%上方的时间已创下2006年以来之最。 两年期美债收益率…",
+      "topics": [
+        "宏观政策",
+        "市场行情"
+      ],
+      "image": "https://wpimg-wscn.awtmt.com/5797940b-031b-41bf-ba36-fc32b52182d0.png"
+    },
+    {
+      "id": "288e98c1a8",
+      "title": "博道基金董事长莫泰山：A股权益投资将重回阿尔法时代",
+      "link": "https://wallstreetcn.com/articles/3789364",
+      "source": "华尔街见闻",
+      "sourceId": "wallstreetcn",
+      "region": "cn",
+      "publishedAt": "2027-01-01T01:15:13.000Z",
+      "summary": "每年年初，博道基金董事长莫泰山都会发文总结过去，展望未来。这篇文章也成为了业内的一个阅读习惯。2027年元旦，莫泰山的新年展望再次如期而至。这次他对宏观经济、产业动向、投资前瞻和AI对人类社会的影响，都做了独到的分析总结，值得关注。全文如下： 2026年，A股市场跌宕起伏，上半年科技板块一枝独秀，气势如虹，下半年却迅速降温。受此影响，沪深…",
+      "topics": [
+        "市场行情",
+        "金融行业"
+      ],
+      "image": ""
+    },
+    {
+      "id": "a91c7e1a03",
+      "title": "Why China is worried about AI’s encryption threat",
+      "link": "https://www.ft.com/content/62a58427-9b1d-4b9e-b87a-68a6b61a485e?syn-25a6b1a6=1",
+      "source": "FT Companies",
+      "sourceId": "ftcompanies",
+      "region": "intl",
+      "publishedAt": "2027-01-01T01:00:17.000Z",
+      "summary": "Alarm bells in Beijing follow unexpected strength in cryptographic research shown by MiniMax’s latest model",
+      "topics": [
+        "加密货币"
+      ],
+      "image": ""
+    },
+    {
+      "id": "a88a15d1d5",
+      "title": "Lighter beer hits the spot as Australians cut back on booze",
+      "link": "https://www.ft.com/content/c6202b73-e23b-44e2-831e-3607ac971c2f?syn-25a6b1a6=1",
+      "source": "FT Companies",
+      "sourceId": "ftcompanies",
+      "region": "intl",
+      "publishedAt": "2027-01-01T00:55:13.000Z",
+      "summary": "Coopers, the country’s biggest locally owned brewer, is thriving despite a decline in alcohol consumption",
+      "topics": [
+        "综合"
+      ],
+      "image": ""
+    },
+    {
+      "id": "8337474ea2",
+      "title": "Law firm fired lawyer accused of targeting US diplomats for China",
+      "link": "https://www.ft.com/content/5b8c4e9c-73f3-4a28-a268-1627f53329ef?syn-25a6b1a6=1",
+      "source": "FT Companies",
+      "sourceId": "ftcompanies",
+      "region": "intl",
+      "publishedAt": "2027-01-01T00:09:43.000Z",
+      "summary": "WilmerHale says it is co-operating with an official investigation",
+      "topics": [
+        "综合"
+      ],
+      "image": ""
+    },
+    {
+      "id": "c397170e27",
+      "title": "美股四连跌收官2026、标普全年仍涨6%，油价与美铜暴涨，通胀预期重挫美债，美元全年涨超9%",
+      "link": "https://wallstreetcn.com/articles/3789302",
+      "source": "华尔街见闻",
+      "sourceId": "wallstreetcn",
+      "region": "cn",
+      "publishedAt": "2026-12-31T23:30:41.000Z",
+      "summary": "美国总统特朗普宣布对进口精炼铜加征阶梯关税，叠加媒体曝光其正考虑恢复对伊朗大规模军事打击，2026年最后一个交易日通胀预期再度升温。 国际油价与铜价大幅飙升，美债遭遇抛售、收益率跳升，美元走强；年末清淡成交放大了股市跌幅，美股以连续第四个交易日下跌结束全年。 周四截至收盘，标普500报7,265.61点，跌0.90%；纳斯达克综合指数报2…",
+      "topics": [
+        "宏观政策",
+        "市场行情",
+        "国际贸易"
+      ],
+      "image": "https://wpimg-wscn.awtmt.com/9c98d8f2-8dda-4423-984c-362aab9bf839.png"
+    },
+    {
+      "id": "5cd354eb25",
+      "title": "长江证券：黄金牛市尚未终结，2027年一季度或筑底，布局不必等美联储降息",
+      "link": "https://wallstreetcn.com/articles/3789355",
+      "source": "华尔街见闻",
+      "sourceId": "wallstreetcn",
+      "region": "cn",
+      "publishedAt": "2026-12-31T23:30:20.000Z",
+      "summary": "经历了从历史高点回撤逾三成的剧烈调整后，黄金牛市结束了吗？长江证券认为，黄金新周期正在进入下半场，而下一轮行情的启动，可能早于美联储首次降息。 12月31日，长江证券王鹤涛、赵超、叶如祯团队发布贵金属行业2027年度投资策略报告《新周期下半场：黄金的压力测试与路径选择》，指出2026年金价深度回撤主要源于高实际利率、强美元与黄金ETF资金…",
+      "topics": [
+        "宏观政策",
+        "市场行情",
+        "金融行业"
+      ],
+      "image": "https://wpimg-wscn.awtmt.com/a8961e95-feba-4699-a426-30e31748897b.png"
+    },
+    {
+      "id": "56f5e30647",
+      "title": "华尔街见闻早餐FM-Radio | 2027年1月1日",
+      "link": "https://wallstreetcn.com/articles/3789352",
+      "source": "华尔街见闻",
+      "sourceId": "wallstreetcn",
+      "region": "cn",
+      "publishedAt": "2026-12-31T23:13:11.000Z",
+      "summary": "华见早安之声 市场概述 美国精炼铜关税落地引发铜价飙升，美伊动武预期与霍尔木兹海峡油轮爆炸推动国际油价大涨6%至7%，能源成本上升叠加美联储鹰派预期推高美债收益率和美元，美股三大指数四连跌收官，盘中创1996年以来最差收官日；A股在网络安全与有色板块带动下收涨并守住3600点，港股半日市小幅收高，黄金白银反弹周四反弹、但全年大跌。 美股…",
+      "topics": [
+        "宏观政策",
+        "市场行情",
+        "国际贸易"
+      ],
+      "image": "https://wdl-wscn.awtmt.com/2ed0c8c8-fb82-499d-b81c-3fd1de114eae"
+    },
+    {
+      "id": "8fa723cbc0",
+      "title": "ChatGPT桌面版被曝偷传本地代码！OpenAI致歉并紧急修复，网友：为何还没被告破产？",
+      "link": "https://wallstreetcn.com/articles/3789349",
+      "source": "华尔街见闻",
+      "sourceId": "wallstreetcn",
+      "region": "cn",
+      "publishedAt": "2026-12-31T23:03:14.000Z",
+      "summary": "即使开发者关闭了全部模型训练和分析选项，OpenAI旗下的ChatGPT桌面版仍会在本地Git仓库对话中，静默上传约1MB的明文代码改动。 12月31日，据安全研究机构Mooth的研究员Clark Holton披露，通过静态逆向工程与隔离虚拟机抓包测试，其确认macOS arm64平台上的ChatGPT桌面版（版本26.1218.1020…",
+      "topics": [
+        "公司财报"
+      ],
+      "image": "https://wpimg-wscn.awtmt.com/7957959d-3986-4570-9d2f-7e64852f6e4c.png"
+    },
+    {
+      "id": "b41a16cb46",
+      "title": "2026年美股赢家输家大洗牌，能源股狂飙40%领跑，AI交易退烧、价值股逆袭",
+      "link": "https://wallstreetcn.com/articles/3789347",
+      "source": "华尔街见闻",
+      "sourceId": "wallstreetcn",
+      "region": "cn",
+      "publishedAt": "2026-12-31T23:02:53.000Z",
+      "summary": "2026年的美股可谓跌宕起伏。 受伊朗战争影响，四大股指在3月下旬几乎同时触底（纳斯达克100指数下跌9%，标普500指数下跌7%），随后一路飙升。 罗素2000指数率先见顶，在8月中旬上涨24%，纳斯达克100指数在10月6日与标普500指数创下历史新高后也紧随其后，但随后人工智能的冲击使其在11月20日之前回落至接近平局。 最终收盘时…",
+      "topics": [
+        "市场行情"
+      ],
+      "image": "https://wpimg-wscn.awtmt.com/9da3b60f-86cc-47a0-af86-7b9f547f26b2.jpeg"
+    },
+    {
+      "id": "0139194af5",
+      "title": "特朗普将加拿大汽车关税提高至35%，赴美扩产可享10%优惠税率",
+      "link": "https://wallstreetcn.com/articles/3789351",
+      "source": "华尔街见闻",
+      "sourceId": "wallstreetcn",
+      "region": "cn",
+      "publishedAt": "2026-12-31T22:21:18.000Z",
+      "summary": "在新年到来之际，特朗普对汽车行业祭出关税“大棒”和投资“胡萝卜”。 当地时间12月31日，美国白宫发布两份由特朗普签署的总统公告，宣布将加拿大乘用车及核心汽车零部件的关税提高至35%，同时推出新的投资激励计划，鼓励汽车制造商扩大美国本土汽车及发动机产能。 根据新规，承诺扩大美国本土产能并获得批准的企业可享受关税减免，包括将部分进口产品的综…",
+      "topics": [
+        "国际贸易"
+      ],
+      "image": "https://wpimg-wscn.awtmt.com/bea1d0cd-144e-4088-bb34-3ea9fbe501fe.png"
+    },
+    {
+      "id": "4fcfc70534",
+      "title": "布油盘中涨超7%！特朗普被曝考虑再次大规模打击伊朗，后称尚未决定动武",
+      "link": "https://wallstreetcn.com/articles/3789298",
+      "source": "华尔街见闻",
+      "sourceId": "wallstreetcn",
+      "region": "cn",
+      "publishedAt": "2026-12-31T22:00:39.000Z",
+      "summary": "美伊战事再现升级风险，油价在年末清淡交投中急升。 据媒体12月31日报道，美国和以色列官员透露，美国总统特朗普正考虑对伊朗发动新一轮大规模军事打击。特朗普政府官员已开会讨论相关选项，以色列军方处于高度戒备状态，但最终决定尚未作出，行动的时间和规模仍不明确。消息传出后，国际原油周四大反弹，布伦特原油盘中涨幅扩大到3.5%、后继续走高，黄金同…",
+      "topics": [
+        "市场行情"
+      ],
+      "image": "https://wpimg-wscn.awtmt.com/5d46b986-e798-41eb-b6a2-bf6c931e30fd.png"
+    },
+    {
+      "id": "935e8d9ad9",
+      "title": "哈塞特：特朗普相信沃什能“驾驭美联储内部各方”，2027年美国经济有望延续近3%增长",
+      "link": "https://wallstreetcn.com/articles/3789346",
+      "source": "华尔街见闻",
+      "sourceId": "wallstreetcn",
+      "region": "cn",
+      "publishedAt": "2026-12-31T21:29:20.000Z",
+      "summary": "尽管特朗普刚刚将美联储称为美国“最危险的敌人”，但据白宫首席经济顾问透露，他对亲自选定的美联储主席沃什依然信心十足。 美东时间12月31日，美国白宫国家经济委员会主任凯文·哈塞特在接受CNBC采访时表示，特朗普相信沃什有能力协调美联储内部的政策分歧，即便总统未必认同美联储的每一项决定，美联储犯下重大错误的可能性也微乎其微。 面对美联储持续…",
+      "topics": [
+        "宏观政策"
+      ],
+      "image": "https://wpimg-wscn.awtmt.com/2d7ff823-7401-4d1c-8993-da8ae1816875.png"
+    },
+    {
+      "id": "ea084c09ac",
+      "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+      "link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+      "source": "CNBC",
+      "sourceId": "cnbc",
+      "region": "intl",
+      "publishedAt": "2026-12-31T21:18:13.000Z",
+      "summary": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
+      "topics": [
+        "公司财报",
+        "消费商业"
+      ],
+      "image": ""
+    },
+    {
+      "id": "a9ecff5f71",
+      "title": "通胀担忧扼杀“圣诞行情”！美股年末四连跌，险创1996年以来最差收官日",
+      "link": "https://wallstreetcn.com/articles/3789343",
+      "source": "华尔街见闻",
+      "sourceId": "wallstreetcn",
+      "region": "cn",
+      "publishedAt": "2026-12-31T21:05:55.000Z",
+      "summary": "2026年最后一个交易日，美股仍未能摆脱抛售压力，早盘三大股指的日内跌幅扩大至1%以上，盘中创1996年来最差年度收官日表现，午盘收窄部分跌幅，收盘时标普和纳指跌不足1%，道指跌近0.9%，均连续四个交易日收跌。此前市场期待的“圣诞行情”迟迟未能兑现，反而在年末最后几个交易日遭遇连续打击，截至收盘，年末收官日表现为创2015年来最差。 这…",
+      "topics": [
+        "宏观政策",
+        "市场行情"
+      ],
+      "image": "https://wpimg-wscn.awtmt.com/a3409762-095a-43c6-be1d-5b336572c8f9.jpeg"
+    },
+    {
+      "id": "d8418a1e04",
+      "title": "2026收官日油价狂飙！布油单日飙升7%，美油大涨近6%，双创五年最大年度涨幅",
+      "link": "https://wallstreetcn.com/articles/3789348",
+      "source": "华尔街见闻",
+      "sourceId": "wallstreetcn",
+      "region": "cn",
+      "publishedAt": "2026-12-31T20:46:04.000Z",
+      "summary": "受美国总统特朗普被曝正权衡对伊朗发动新一轮大规模军事打击的消息刺激，全球原油基准价格在2026年全年创下五年来最大年度涨幅。 12月31日截至收盘，WTI 2月原油期货收涨4.51美元，涨幅5.91%，报80.87美元/桶；布伦特原油日内涨幅一度达7.0%，报90.23美元/桶。 与此同时，欧洲天然气期货价格周四上涨逾4%，全年价格水平接…",
+      "topics": [
+        "市场行情"
+      ],
+      "image": "https://wpimg-wscn.awtmt.com/e861775c-63e1-4f85-91e5-42ab34b9da0e.png"
+    },
+    {
+      "id": "7aa49b240f",
+      "title": "比特币年内重挫42%，2027年恐难翻身？美联储加息、量子计算威胁挥之不去，渣打将目标价砍半",
+      "link": "https://wallstreetcn.com/articles/3789345",
+      "source": "华尔街见闻",
+      "sourceId": "wallstreetcn",
+      "region": "cn",
+      "publishedAt": "2026-12-31T20:45:59.000Z",
+      "summary": "经历了四年来最惨淡的一年后，比特币在2027年可能仍难摆脱低迷走势，美联储加息和量子计算技术的快速突破正成为压制其价格的两大风险。 据路透社12月18日报道，多位分析师和加密货币行业高管预计，宏观经济和网络安全风险将在2027年持续拖累比特币表现。受美联储加息、AI交易剧烈波动以及量子计算威胁日益加剧等因素影响，比特币2026年以来已累计…",
+      "topics": [
+        "宏观政策",
+        "市场行情",
+        "公司财报"
+      ],
+      "image": "https://wpimg-wscn.awtmt.com/b6d74f1e-db34-48ed-b054-b6383fe1d39e.png"
+    },
+    {
+      "id": "f405ea0bcf",
+      "title": "Gamma“缓冲垫”消失，美股直面宏观风险，标普跌破7300点或引发年末抛售",
+      "link": "https://wallstreetcn.com/articles/3789342",
+      "source": "华尔街见闻",
+      "sourceId": "wallstreetcn",
+      "region": "cn",
+      "publishedAt": "2026-12-31T18:45:29.000Z",
+      "summary": "美股迎来2026年最后一个交易日，恰逢期权市场的“减震器”失灵，地缘政治和通胀风险却再度升温。 12月31日，彭博分析师Michael Ball撰文指出，随着负Gamma敞口扩大，美股对宏观风险的敏感性正在上升，年末最后一个交易日或将迎来剧烈震荡。 一方面，美国铜关税政策落地引发铜价飙升，美联储会议纪要进一步强化鹰派立场，叠加美国可能再次…",
+      "topics": [
+        "宏观政策",
+        "市场行情",
+        "国际贸易"
+      ],
+      "image": "https://wpimg-wscn.awtmt.com/3a0f1363-5f87-49a8-82ca-4561143ac239.png"
+    },
+    {
+      "id": "403d669b09",
+      "title": "Groq seeks to dismiss lawsuit over $20bn Nvidia licensing deal",
+      "link": "https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d?syn-25a6b1a6=1",
+      "source": "FT Companies",
+      "sourceId": "ftcompanies",
+      "region": "intl",
+      "publishedAt": "2026-12-31T17:32:38.000Z",
+      "summary": "Semiconductor start-up says ‘acqui-hire’ deal was a windfall to which traditional M&A law is inapplicable",
+      "topics": [
+        "公司财报"
+      ],
+      "image": ""
+    },
+    {
+      "id": "669c13b34e",
+      "title": "报道：英伟达拟投68亿美元支持三星电机建厂，加码AI芯片先进封装基板产能",
+      "link": "https://wallstreetcn.com/articles/3789339",
+      "source": "华尔街见闻",
+      "sourceId": "wallstreetcn",
+      "region": "cn",
+      "publishedAt": "2026-12-31T15:55:17.000Z",
+      "summary": "AI算力竞赛持续升温，英伟达正将巨额资金投向芯片供应链上游，以确保关键零部件的供应。 12月31日，据《韩国经济日报》报道，英伟达计划投资约9万亿韩元（约合68亿美元），支持三星电机（Samsung Electro-Mechanics）扩大先进半导体封装基板产能。 据报道，这笔资金将用于支持三星电机在韩国世宗和釜山建设新工厂，生产用于AI…",
+      "topics": [
+        "国际贸易"
+      ],
+      "image": ""
+    },
+    {
+      "id": "31b49e72f0",
+      "title": "押注下一代光刻机！三星拟2027年验证High-NA EUV，剑指2028年全球首家用于DRAM量产",
+      "link": "https://wallstreetcn.com/articles/3789340",
+      "source": "华尔街见闻",
+      "sourceId": "wallstreetcn",
+      "region": "cn",
+      "publishedAt": "2026-12-31T15:55:09.000Z",
+      "summary": "三星电子正押注下一代光刻技术，试图在DRAM制程迈向10纳米以下之际，抢占存储芯片制造的技术制高点。 据韩媒Chosun Biz援引业内人士消息报道，三星电子计划于2027年对高数值孔径极紫外光刻（High-NA EUV）技术展开验证，重点评估设备性能、良率及生产效率，力争于2028年成为全球首家将该技术应用于DRAM量产的芯片制造商…",
+      "topics": [
+        "综合"
+      ],
+      "image": ""
+    },
+    {
+      "id": "8234f450fe",
+      "title": "Why has the US banned Chinese cars?",
+      "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "sourceId": "bbc",
+      "region": "intl",
+      "publishedAt": "2026-12-31T15:16:36.000Z",
+      "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
+      "topics": [
+        "综合"
+      ],
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg"
+    },
+    {
+      "id": "f1f88a198e",
+      "title": "A股年度图鉴：天量成交、上半年AI狂飙、下半年红利逆袭，“股王”21次易主、茅台笑到最后",
+      "link": "https://wallstreetcn.com/articles/3789337",
+      "source": "华尔街见闻",
+      "sourceId": "wallstreetcn",
+      "region": "cn",
+      "publishedAt": "2026-12-31T14:14:30.000Z",
+      "summary": "2026年的A股，在最后一个交易日迎来普涨，却很难用一场跨年红包行情概括全年。 这一年，市场经历了从高位冲刺到深度调整的反复拉锯。上证指数年初一度逼近4000点，5月中旬冲上4258.86点，创下十年新高，此后震荡回落；创业板指全年下跌30.47%，创近15年来最大年度跌幅。与此同时，全年成交额首次突破560万亿元，市场交投规模再创新高…",
+      "topics": [
+        "市场行情",
+        "消费商业"
+      ],
+      "image": "https://wpimg-wscn.awtmt.com/255629ed-431d-4c49-b29d-c355f146c776.png"
+    },
+    {
+      "id": "87f9265c8f",
+      "title": "Energy bills forecast to drop by just 1% in spring after big rise in January",
+      "link": "https://www.ft.com/content/66437e5a-4221-4de6-90e6-cfa28ef09c80?syn-25a6b1a6=1",
+      "source": "FT Companies",
+      "sourceId": "ftcompanies",
+      "region": "intl",
+      "publishedAt": "2026-12-31T12:09:40.000Z",
+      "summary": "Estimates from Cornwall Insight add to pressure on Andy Burnham’s pledge to cut living costs",
+      "topics": [
+        "综合"
+      ],
+      "image": ""
+    },
+    {
+      "id": "0c493d5692",
+      "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+      "link": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "sourceId": "bbc",
+      "region": "intl",
+      "publishedAt": "2026-12-31T12:06:55.000Z",
+      "summary": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
+      "topics": [
+        "综合"
+      ],
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9853/live/28b6cd60-0509-11f2-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "id": "e2f9bc4a62",
+      "title": "Happy families make better businesses",
+      "link": "https://www.ft.com/content/2840aa14-640a-4c9d-9028-76968946d2e7?syn-25a6b1a6=1",
+      "source": "FT Companies",
+      "sourceId": "ftcompanies",
+      "region": "intl",
+      "publishedAt": "2026-12-31T12:00:08.000Z",
+      "summary": "The Del Vecchio struggle at EssilorLuxottica shows the need for corporate dynasties to work together",
+      "topics": [
+        "综合"
+      ],
+      "image": ""
+    },
+    {
+      "id": "e7053648cb",
+      "title": "千里科技牵手北汽旗下元启，拓展吉利之外的智能汽车业务",
+      "link": "https://wallstreetcn.com/articles/3789330",
+      "source": "华尔街见闻",
+      "sourceId": "wallstreetcn",
+      "region": "cn",
+      "publishedAt": "2026-12-31T11:22:16.000Z",
+      "summary": "千里科技在吉利体系之外的业务拓展取得新进展。 2026年12月31日，千里科技宣布与北汽集团全资子公司北京元启物理智能科技有限公司（以下简称“北京元启”）签署战略合作协议。双方将以新一代智能汽车为载体，围绕技术研发、商业生态与资本协同开展长期合作，推动物理AI在汽车产业的规模化应用。 北京元启是北汽集团布局物理AI的重要平台。2026年1…",
+      "topics": [
+        "公司财报"
+      ],
+      "image": ""
+    },
+    {
+      "id": "1f7fd2c513",
+      "title": "Missing the cut: how Wall Street’s bid to revive LIV Golf unravelled",
+      "link": "https://www.ft.com/content/e127fbc7-1ce8-4d12-86cf-592f4e77b16e?syn-25a6b1a6=1",
+      "source": "FT Companies",
+      "sourceId": "ftcompanies",
+      "region": "intl",
+      "publishedAt": "2026-12-31T11:00:07.000Z",
+      "summary": "BC Partners saw opportunity in Saudi Arabia’s $5bn misadventure but could not overcome the sport’s cauldron of rivalries",
+      "topics": [
+        "市场行情",
+        "创投融资"
+      ],
+      "image": ""
+    },
+    {
+      "id": "bfd2d57c5e",
+      "title": "Household energy bills forecast to fall in spring - but by just 1%",
+      "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "sourceId": "bbc",
+      "region": "intl",
+      "publishedAt": "2026-12-31T09:21:59.000Z",
+      "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
+      "topics": [
+        "综合"
+      ],
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f288/live/4f7732b0-0549-11f2-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "id": "ec9ea5d911",
+      "title": "Bet365 boss gets £276m payout but profits fall",
+      "link": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "sourceId": "bbc",
+      "region": "intl",
+      "publishedAt": "2026-12-31T08:11:04.000Z",
+      "summary": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
+      "topics": [
+        "公司财报"
+      ],
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82f4/live/80bd9dd0-04ec-11f2-9514-49a7f04c362c.jpg"
+    },
+    {
+      "id": "24ba0c8e39",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "sourceId": "bbc",
+      "region": "intl",
+      "publishedAt": "2026-12-31T07:20:23.000Z",
+      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+      "topics": [
+        "综合"
+      ],
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg"
+    },
+    {
+      "id": "372dd12871",
+      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+      "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "sourceId": "bbc",
+      "region": "intl",
+      "publishedAt": "2026-12-31T01:52:39.000Z",
+      "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+      "topics": [
+        "消费商业"
+      ],
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg"
+    },
+    {
+      "id": "5c0e1ff8ec",
+      "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+      "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "sourceId": "bbc",
+      "region": "intl",
+      "publishedAt": "2026-12-31T00:07:05.000Z",
+      "summary": "Questions are being raised about Britain's energy security and the system's increasing cost.",
+      "topics": [
+        "综合"
+      ],
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41e2/live/2e0bedd0-fdf3-11f1-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "id": "d271563816",
+      "title": "Restaurant bankruptcies hit record high in 2026",
+      "link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+      "source": "CNBC",
+      "sourceId": "cnbc",
+      "region": "intl",
+      "publishedAt": "2026-12-30T17:39:28.000Z",
+      "summary": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
+      "topics": [
+        "公司财报",
+        "金融行业",
+        "消费商业"
+      ],
+      "image": ""
+    },
+    {
+      "id": "182391b342",
+      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+      "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "sourceId": "bbc",
+      "region": "intl",
+      "publishedAt": "2026-12-30T16:27:31.000Z",
+      "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+      "topics": [
+        "综合"
+      ],
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b1c/live/21cb61b0-046d-11f2-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "id": "454da39914",
+      "title": "信达拟斥15亿买浦合 押注下一批小分子新药",
+      "link": "https://www.ftchinese.com/story/099bfe7c-2f1b-4936-94fd-f7dbcd584b5c",
+      "source": "FT中文网",
+      "sourceId": "ftchinese",
+      "region": "cn",
+      "publishedAt": "2026-12-30T16:00:00.000Z",
+      "summary": "信达拟斥15亿元收购苏州新药研发商浦合医药，后者已将一款小分子抗癌候选药独家授权予拜耳。",
+      "topics": [
+        "公司财报"
+      ],
+      "image": ""
+    },
+    {
+      "id": "a68ffac877",
+      "title": "英国：盘点2026，展望2027",
+      "link": "https://www.ftchinese.com/story/52acf433-7545-40cc-af3e-993d3b0761a8",
+      "source": "FT中文网",
+      "sourceId": "ftchinese",
+      "region": "cn",
+      "publishedAt": "2026-12-30T16:00:00.000Z",
+      "summary": "何越：2026年，英国迎来了一位试图为国家重新确定发展方向的首相。2027年，伯纳姆能否获得英国选民对这一方向的民主授权，将成为英国政治的重要看点。",
+      "topics": [
+        "综合"
+      ],
+      "image": ""
+    },
+    {
+      "id": "2a932dcb22",
+      "title": "一位经济学家的年终总结：当冷战是这个时代的“原生家庭”",
+      "link": "https://www.ftchinese.com/story/1a4754fd-e085-48c4-bd4c-29194655f3d0",
+      "source": "FT中文网",
+      "sourceId": "ftchinese",
+      "region": "cn",
+      "publishedAt": "2026-12-30T16:00:00.000Z",
+      "summary": "万喆：这个世界，正处在冷战这个”原生家庭”的将脱离未脱离时期。二元对立的意识于这个时代，是一种宿命。",
+      "topics": [
+        "综合"
+      ],
+      "image": ""
+    },
+    {
+      "id": "a558d4f561",
+      "title": "每周时事分析：特朗普用台湾问题上的让步换取对古巴动武？",
+      "link": "https://www.ftchinese.com/story/27cb88da-1a45-4d52-9699-580ce01fdac1",
+      "source": "FT中文网",
+      "sourceId": "ftchinese",
+      "region": "cn",
+      "publishedAt": "2026-12-30T16:00:00.000Z",
+      "summary": "曹辛：特朗普可能在用台湾归属的言论，取悦中方并换取中方默认他军事打击古巴，起码使中方不至于反应过于强烈。",
+      "topics": [
+        "综合"
+      ],
+      "image": ""
+    },
+    {
+      "id": "e1325e09ce",
+      "title": "微医再闯港股，医保生意试水广州",
+      "link": "https://www.ftchinese.com/story/3ba31ee1-38c4-44c7-bbc2-db7fba88e19a",
+      "source": "FT中文网",
+      "sourceId": "ftchinese",
+      "region": "cn",
+      "publishedAt": "2026-12-30T16:00:00.000Z",
+      "summary": "靠网上挂号服务起家的微医控股，近年在天津做起由地方医保付费的慢性病管理业务，如今公司再传赴港上市，也计划把这门生意拓展到广州花都。",
+      "topics": [
+        "市场行情",
+        "公司财报"
+      ],
+      "image": ""
+    },
+    {
+      "id": "fb8a5882cf",
+      "title": "我们为什么逃不出优绩主义？",
+      "link": "https://www.ftchinese.com/story/110880e9-65a6-4462-9194-deae2250d000",
+      "source": "FT中文网",
+      "sourceId": "ftchinese",
+      "region": "cn",
+      "publishedAt": "2026-12-30T16:00:00.000Z",
+      "summary": "袁漪琳：优绩主义之所以是逃不开的“宿命”，或许恰恰是因为，我们不愿意放弃那些使优绩主义得以产生的现代价值。",
+      "topics": [
+        "综合"
+      ],
+      "image": ""
+    },
+    {
+      "id": "d298461837",
+      "title": "上海打车变贵之后，我们该讨论什么？",
+      "link": "https://www.ftchinese.com/story/4f85f455-d0f2-4ae8-a51b-9c9c9efe2cdc",
+      "source": "FT中文网",
+      "sourceId": "ftchinese",
+      "region": "cn",
+      "publishedAt": "2026-12-30T16:00:00.000Z",
+      "summary": "刘远举：安全与自由、利益与权利，对这些问题的认知，正是社会的内在制度。",
+      "topics": [
+        "综合"
+      ],
+      "image": ""
+    },
+    {
+      "id": "87e3294fce",
+      "title": "谋划2027：企业的核心竞争力，还能用来做什么？",
+      "link": "https://www.ftchinese.com/story/70bcbfe4-593f-4a35-b8ed-2403a7c25d59",
+      "source": "FT中文网",
+      "sourceId": "ftchinese",
+      "region": "cn",
+      "publishedAt": "2026-12-30T16:00:00.000Z",
+      "summary": "滕斌圣、王小龙：企业在谋划2027年发展战略时，可以思考三个问题：如何充分发掘自身资源的潜在价值，如何获取和配置发展所需的资源，及如何在利用外部资源的过程中保持和发展自身的竞争优势。",
+      "topics": [
+        "综合"
+      ],
+      "image": ""
+    },
+    {
+      "id": "fbaf2040dc",
+      "title": "当央企被赋予“稳市”新契约",
+      "link": "https://www.ftchinese.com/story/99138595-84df-4b82-b554-cc23ed59dfda",
+      "source": "FT中文网",
+      "sourceId": "ftchinese",
+      "region": "cn",
+      "publishedAt": "2026-12-30T16:00:00.000Z",
+      "summary": "周俊：过去，A股“稳市”常带危机应对的行政脉冲色彩，2026年岁末的组合拳则标志着监管逻辑的跃迁，从阶段性应急救市转向制度化、常态化的内在稳定机制建设。",
+      "topics": [
+        "市场行情"
+      ],
+      "image": ""
+    },
+    {
+      "id": "73f7901b4a",
+      "title": "从杜甫到“AI之脑”：2026年我在阅读中的漫游",
+      "link": "https://www.ftchinese.com/story/a529c99d-867b-4350-994d-d9329cbb71d5",
+      "source": "FT中文网",
+      "sourceId": "ftchinese",
+      "region": "cn",
+      "publishedAt": "2026-12-30T16:00:00.000Z",
+      "summary": "追随杜甫的诗篇，可以体会到在飘零的人生中，那些被文字承载的情感和力量；而阅读奥古斯丁、弗兰肯斯坦与AI圈的名人传记，又能看到“造物者”们的那些执着与矛盾。",
+      "topics": [
+        "综合"
+      ],
+      "image": ""
+    },
+    {
+      "id": "b23d56537d",
+      "title": "巴登-巴登：音乐家的林荫路与文豪的赌场",
+      "link": "https://www.ftchinese.com/story/c10aa2c4-bdb0-4593-8941-96006718c739",
+      "source": "FT中文网",
+      "sourceId": "ftchinese",
+      "region": "cn",
+      "publishedAt": "2026-12-30T16:00:00.000Z",
+      "summary": "在漫长的岁月里，人们不断到访这座黑森林边的小城，他们之中就包括音乐家、艺术家、演员和作家，他们将生命中的一段时光留在了这里，这座城市也因此拥有了不少轶闻和秘密。",
+      "topics": [
+        "综合"
+      ],
+      "image": ""
+    },
+    {
+      "id": "a03ba5a3dc",
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "sourceId": "bbc",
+      "region": "intl",
+      "publishedAt": "2026-12-30T15:32:19.000Z",
+      "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+      "topics": [
+        "综合"
+      ],
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9963/live/629e6a60-045f-11f2-bf77-69cfcc2b6d8b.jpg"
+    },
+    {
+      "id": "8438d6be0f",
+      "title": "In praise of pessimistic newspapers",
+      "link": "https://www.economist.com/finance-and-economics/2026/12/30/in-praise-of-pessimistic-newspapers",
+      "source": "The Economist",
+      "sourceId": "economist",
+      "region": "intl",
+      "publishedAt": "2026-12-30T11:23:28.000Z",
+      "summary": "Why do the media report more bad news than good?",
+      "topics": [
+        "综合"
+      ],
+      "image": ""
+    },
+    {
+      "id": "b356ee590e",
+      "title": "Which stock markets did best in 2026?",
+      "link": "https://www.economist.com/finance-and-economics/2026/12/30/which-stock-markets-did-best-in-2026",
+      "source": "The Economist",
+      "sourceId": "economist",
+      "region": "intl",
+      "publishedAt": "2026-12-30T11:20:53.000Z",
+      "summary": "Eastern European bourses were at the head of the field",
+      "topics": [
+        "市场行情"
+      ],
+      "image": ""
+    },
+    {
+      "id": "fa67949ff9",
+      "title": "China’s modest tax reform reveals a worrying lack of fiscal courage",
+      "link": "https://www.economist.com/finance-and-economics/2026/12/30/chinas-modest-tax-reform-reveals-a-worrying-lack-of-fiscal-courage",
+      "source": "The Economist",
+      "sourceId": "economist",
+      "region": "intl",
+      "publishedAt": "2026-12-30T11:17:39.000Z",
+      "summary": "Local governments need a new source of revenue",
+      "topics": [
+        "宏观政策",
+        "公司财报"
+      ],
+      "image": ""
+    },
+    {
+      "id": "0fa98f01f7",
+      "title": "AI doesn’t seem to have lifted productivity",
+      "link": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
+      "source": "The Economist",
+      "sourceId": "economist",
+      "region": "intl",
+      "publishedAt": "2026-12-30T11:08:31.000Z",
+      "summary": "We searched high and low. But even in the most promising places, the technology’s impact appears limited",
+      "topics": [
+        "综合"
+      ],
+      "image": ""
+    },
+    {
+      "id": "8c9e3d3710",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "sourceId": "bbc",
+      "region": "intl",
+      "publishedAt": "2026-12-30T10:47:35.000Z",
+      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "topics": [
+        "综合"
+      ],
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg"
+    }
+  ],
+  "markets": {
+    "source": "腾讯行情",
+    "note": "延迟行情，仅供参考，不构成投资建议",
+    "fetchedAt": "2027-01-02T05:30:27.436Z",
+    "items": [
+      {
+        "code": "sh000001",
+        "name": "上证指数",
+        "price": 3610.97,
+        "change": 27.4,
+        "changePct": 0.76,
+        "time": "2026-12-31 16:14"
+      },
+      {
+        "code": "sz399001",
+        "name": "深证成指",
+        "price": 10497.77,
+        "change": 173.59,
+        "changePct": 1.68,
+        "time": "2026-12-31 16:14"
+      },
+      {
+        "code": "sz399006",
+        "name": "创业板指",
+        "price": 2227.2,
+        "change": 31.86,
+        "changePct": 1.45,
+        "time": "2026-12-31 16:14"
+      },
+      {
+        "code": "hkHSI",
+        "name": "恒生指数",
+        "price": 22773.48,
+        "change": 49.67,
+        "changePct": 0.22,
+        "time": "2026-12-31 18:31"
+      },
+      {
+        "code": "usDJI",
+        "name": "道琼斯",
+        "price": 49520.78,
+        "change": -441.73,
+        "changePct": -0.88,
+        "time": "2026-12-31 16:30"
+      },
+      {
+        "code": "usIXIC",
+        "name": "纳斯达克",
+        "price": 24493.17,
+        "change": -236.65,
+        "changePct": -0.96,
+        "time": "2026-12-31 17:15"
+      },
+      {
+        "code": "usINX",
+        "name": "标普500",
+        "price": 7265.61,
+        "change": -65.83,
+        "changePct": -0.9,
+        "time": "2026-12-31 16:30"
+      },
+      {
+        "code": "hf_GC",
+        "name": "COMEX黄金",
+        "price": 3590.27,
+        "change": 56.67,
+        "changePct": 1.6,
+        "time": "2027-01-01 05:59"
+      },
+      {
+        "code": "hf_CL",
+        "name": "WTI原油",
+        "price": 80.74,
+        "change": 4.38,
+        "changePct": 5.74,
+        "time": "2027-01-01 05:59"
+      }
+    ]
+  }
+}

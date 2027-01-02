@@ -29,8 +29,8 @@ jobs:
         run: |
           mkdir -p _site/data
           cp -r public/. _site/
-          cp data/news.json _site/data/news.json
-          echo "站点文件：" && find _site -maxdepth 2 -type f | sort
+          cp data/*.json _site/data/
+          echo "站点文件：" && find _site -maxdepth 3 -type f | sort
 
       - name: 配置 Pages
         uses: actions/configure-pages@v5

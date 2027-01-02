@@ -1,14 +1,16 @@
 {
   "name": "tech-daily-brief",
   "version": "1.0.0",
-  "description": "科技简报 · 每日国内外科技新闻聚合应用",
+  "description": "科技简报 / 财经简报 · 每日国内外新闻聚合应用",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
     "fetch": "node fetcher.js",
+    "fetch:tech": "node fetcher.js tech",
+    "fetch:finance": "node fetcher.js finance",
     "publish:data": "node publish.js"
   },
-  "keywords": ["科技新闻", "简报", "RSS", "聚合"],
+  "keywords": ["科技新闻", "财经新闻", "简报", "RSS", "聚合"],
   "license": "MIT",
   "dependencies": {
     "rss-parser": "^3.13.0"

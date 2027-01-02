@@ -1,11 +1,16 @@
-// 抓取最新新闻 → 提交数据 → 推送到 GitHub（触发 GitHub Pages 自动发布公共站点与数据）
+// 抓取最新简报（科技 + 财经）→ 提交数据 → 推送到 GitHub（触发 GitHub Pages 自动发布站点与公共数据）
 // 用法: npm run publish:data
 
 const { execFileSync } = require('child_process');
-const { fetchAll } = require('./fetcher');
+const { fetchAllBriefs } = require('./fetcher');
 
 const ROOT = __dirname;
-const DATA_FILES = ['data/news.json', 'public/data.js'];
+const DATA_FILES = [
+  'data/news.json',
+  'data/finance.json',
+  'public/data.js',
+  'public/finance/data.js',
+];
 
 function git(args) {
   return execFileSync('git', args, {
@@ -17,15 +22,26 @@ function git(args) {
 }
 
 function sleep(ms) {
+  // 同步等待（Atomics.wait），避免引入额外依赖
   Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, ms);
 }
 
-(async () => {
-  const payload = await fetchAll();
-  console.log(
-    `[publish] 抓取完成：${payload.date} · 共 ${payload.stats.total} 条` +
-      `（国内 ${payload.stats.cn} / 国外 ${payload.stats.intl}，来源 ${payload.stats.sourceOk}/${payload.stats.sourceCount}）`
+function briefLine(label, p) {
+  if (!p) return `${label} 抓取失败`;
+  const markets = p.markets ? `，行情 ${p.markets.items.length} 项` : '';
+  return (
+    `${label}：${p.date} · ${p.stats.total} 条（国内 ${p.stats.cn} / 国外 ${p.stats.intl}，来源 ${p.stats.sourceOk}/${p.stats.sourceCount}${markets}）`
   );
+}
+
+(async () => {
+  const briefs = await fetchAllBriefs();
+  const payloads = Object.values(briefs).filter(Boolean);
+  const date = (briefs.tech && briefs.tech.date) || (payloads[0] && payloads[0].date) || '';
+
+  console.log('[publish] 抓取完成');
+  console.log('  ' + briefLine('科技', briefs.tech));
+  console.log('  ' + briefLine('财经', briefs.finance));
 
   const status = git(['status', '--porcelain', '--', ...DATA_FILES]);
   if (!status) {
@@ -34,7 +50,10 @@ function sleep(ms) {
   }
 
   git(['add', '--', ...DATA_FILES]);
-  const msg = `chore: 更新 ${payload.date} 简报数据（${payload.stats.total} 条）`;
+  const parts = Object.entries(briefs)
+    .filter(([, p]) => p)
+    .map(([id, p]) => `${id === 'tech' ? '科技' : id === 'finance' ? '财经' : id} ${p.stats.total} 条`);
+  const msg = `chore: 更新 ${date} 简报数据（${parts.join(' / ')}）`;
   git(['commit', '-m', msg]);
   console.log(`[publish] 已提交：${msg}`);
 

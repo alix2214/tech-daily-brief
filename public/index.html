@@ -12,10 +12,14 @@
 
   <header class="topbar">
     <div class="wrap topbar-inner">
-      <a class="brand" href="/" aria-label="科技简报首页">
+      <a class="brand" href="index.html" aria-label="科技简报首页">
         <span class="brand-mark">T</span>
         <span class="brand-text"><b>科技简报</b><small>TECH DAILY BRIEF</small></span>
       </a>
+      <nav class="channels" aria-label="栏目切换">
+        <a class="channel on" href="index.html" aria-current="page">科技</a>
+        <a class="channel" href="finance/index.html">财经</a>
+      </nav>
       <div class="top-actions">
         <span class="today-pill" id="todayPill">—</span>
         <button class="btn" id="themeBtn" type="button" title="切换深浅色">夜间</button>
@@ -99,6 +103,19 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
+  <script>
+    window.__BRIEF_META__ = {
+      name: '科技简报',
+      tagline: '今日国内外科技要闻',
+      api: '/api/news',
+      refreshApi: '/api/refresh',
+      topicColors: {
+        'AI': '#d4552f', '芯片': '#3b6ea5', '消费电子': '#b7791f', '汽车出行': '#2f8a68',
+        '航天探索': '#6b5bb5', '科学前沿': '#248f8f', '互联网商业': '#b0537a',
+        '软件开源': '#5f7d3c', '网络安全': '#9a4a38', '综合': '#928b7d',
+      },
+    };
+  </script>
   <script src="data.js"></script>
   <script src="app.js"></script>
 </body>
